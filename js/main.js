@@ -12,6 +12,11 @@
 
   const videos = [
     {
+      url: 'https://youtu.be/mZu1xl_SjwY?si=IWcpjcFJNUS4IWId',
+      category: 'Recent Work',
+      role: 'Editor'
+    },
+    {
       url: 'https://youtu.be/3Cz5BoeKXlA',
       category: 'Documentary',
       role: 'Script Writer & Editor'
