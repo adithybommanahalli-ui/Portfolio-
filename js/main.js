@@ -11,61 +11,195 @@
      ───────────────────────────────────────────────────────────── */
 
   const videos = [
+
+    /* ═══════════════════════════════════════════════════════════════
+       FEATURED / PRIORITY WORK
+       These videos appear FIRST on the portfolio.
+       ═══════════════════════════════════════════════════════════════ */
+
     {
-      url: 'https://youtu.be/mZu1xl_SjwY?si=IWcpjcFJNUS4IWId',
-      category: 'Recent Work',
+      title: 'Hotel Pumerai — Promotional Reel',
+      url: 'https://youtube.com/shorts/m5PcQgyvdt4',
+      category: 'Hospitality',
       role: 'Editor'
     },
+
+    {
+      title: 'Ambika Furniture',
+      url: 'https://youtube.com/shorts/v7oaA7IHgcA',
+      category: 'Commercial',
+      role: 'Editor'
+    },
+
+    {
+      title: 'A.F. — Promotional Edit',
+      url: 'https://youtube.com/shorts/miSVqjb3rps',
+      category: 'Commercial',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Pointers — Edit 01',
+      url: 'https://youtube.com/shorts/Uva1OL3QkRg',
+      category: 'Promotional',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Pointers — Edit 02',
+      url: 'https://youtube.com/shorts/Pati-GXzDI0',
+      category: 'Promotional',
+      role: 'Editor'
+    },
+
+    {
+      title: 'INSD Davangere',
+      url: 'https://youtube.com/shorts/DQ6H2W5xdJk',
+      category: 'Institutional',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Orange',
+      url: 'https://youtube.com/shorts/ESmUaVUW09Q',
+      category: 'Promotional',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Winners',
+      url: 'https://youtube.com/shorts/vf7qO1Jg_uc',
+      category: 'Event',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Supreme Computers',
+      url: 'https://youtube.com/shorts/p8tcx907mMM',
+      category: 'Commercial',
+      role: 'Editor'
+    },
+
+    {
+      title: 'SSH',
+      url: 'https://youtube.com/shorts/SXuAxt8pNxs',
+      category: 'Promotional',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Deepu Car Detailing Studio',
+      url: 'https://youtube.com/shorts/BKux6y2jBVU',
+      category: 'Automotive',
+      role: 'Editor'
+    },
+
+    {
+      title: 'NKPC',
+      url: 'https://youtube.com/shorts/RnJn4QessT0',
+      category: 'Promotional',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Hotel Pumerai — Room Showcase',
+      url: 'https://youtube.com/shorts/whaUO4Dd1Qk',
+      category: 'Hospitality',
+      role: 'Editor'
+    },
+
+    {
+      title: 'WE DO',
+      url: 'https://youtube.com/shorts/yJKRffTWXtA',
+      category: 'Promotional',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Hotel Pumerai — Workers',
+      url: 'https://youtube.com/shorts/Yg5Wh6lyqiU',
+      category: 'Hospitality',
+      role: 'Editor'
+    },
+
+    {
+      title: 'Hotel Pumerai — Independence Day',
+      url: 'https://youtube.com/shorts/dM0cNaccPTo',
+      category: 'Event',
+      role: 'Editor'
+    },
+
+
+    /* ═══════════════════════════════════════════════════════════════
+       EXISTING PORTFOLIO WORK
+       ═══════════════════════════════════════════════════════════════ */
+
+    {
+      url: 'https://youtu.be/MZeGjzZO-CY',
+      category: 'Instagram Reel',
+      role: 'Editor'
+    },
+
     {
       url: 'https://youtu.be/3Cz5BoeKXlA',
       category: 'Documentary',
       role: 'Script Writer & Editor'
     },
+
     {
       url: 'https://youtu.be/4EuBiALfeHI',
       category: 'Sports Edit',
       role: 'Editor'
     },
+
     {
       url: 'https://youtu.be/lLyaOzqZaPY',
       category: 'Promotional',
       role: 'Editor'
     },
+
     {
       url: 'https://youtu.be/gFaIWhh5SJA',
       category: 'Client Work',
       role: 'Videographer & Editor'
     },
+
     {
       url: 'https://youtu.be/Fm07EM3hIPw',
       category: 'Delivery Video',
       role: 'Videographer & Editor'
     },
+
     {
       url: 'https://youtube.com/shorts/0sa1uQnqi0Y',
       category: 'Admission Video',
       role: 'Editor'
     },
+
     {
       url: 'https://youtube.com/shorts/V_rLp_oOnxg',
       category: 'Expo Coverage',
       role: 'Videographer & Editor'
     },
+
     {
       url: 'https://youtu.be/akMWKE8Nzlw',
       category: 'Sports Edit',
       role: 'Editor'
     },
+
     {
       url: 'https://youtube.com/shorts/5qi8JwAgidM',
       category: 'Sports Edit',
       role: 'Editor'
     },
+
     {
       url: 'https://youtube.com/shorts/VPo5byt3Ifo',
       category: 'Historical Edit',
       role: 'Editor'
     }
+
   ];
 
 
@@ -142,12 +276,56 @@
     }
   }
 
+  /* ─────────────────────────────────────────────────────────────
+     BORDER GLOW HANDLERS
+     ───────────────────────────────────────────────────────────── */
+
+  const getCenterOfElement = (el) => {
+    const rect = el.getBoundingClientRect();
+    return [rect.width / 2, rect.height / 2];
+  };
+
+  const getEdgeProximity = (el, x, y) => {
+    const [cx, cy] = getCenterOfElement(el);
+    const dx = x - cx;
+    const dy = y - cy;
+    let kx = Infinity;
+    let ky = Infinity;
+    if (dx !== 0) kx = cx / Math.abs(dx);
+    if (dy !== 0) ky = cy / Math.abs(dy);
+    return Math.min(Math.max(1 / Math.min(kx, ky), 0), 1);
+  };
+
+  const getCursorAngle = (el, x, y) => {
+    const [cx, cy] = getCenterOfElement(el);
+    const dx = x - cx;
+    const dy = y - cy;
+    if (dx === 0 && dy === 0) return 0;
+    const radians = Math.atan2(dy, dx);
+    let degrees = radians * (180 / Math.PI) + 90;
+    if (degrees < 0) degrees += 360;
+    return degrees;
+  };
+
+  const handlePointerMove = (e) => {
+    const card = e.currentTarget;
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const edge = getEdgeProximity(card, x, y);
+    const angle = getCursorAngle(card, x, y);
+
+    card.style.setProperty('--edge-proximity', (edge * 100).toFixed(3));
+    card.style.setProperty('--cursor-angle', `${angle.toFixed(3)}deg`);
+  };
+
   /**
    * Create a single portfolio card DOM element.
    */
   function createCard(video, metadata, videoId, index) {
     const article = document.createElement('article');
-    article.className = 'work-card';
+    article.className = 'work-card border-glow-card';
     article.setAttribute('data-reveal', '');
     article.setAttribute('data-reveal-delay', (index % 2) + 1);
     article.setAttribute('data-video-id', videoId);
@@ -157,37 +335,42 @@
     const isShorts = video.url.includes('/shorts/');
 
     article.innerHTML = `
-      <div class="work-card__visual">
-        <div class="work-card__visual-bg"
-          style="--card-gradient: linear-gradient(135deg, rgba(139,92,246,0.15) 0%, rgba(8,8,8,0.7) 100%)">
+      <span class="edge-light"></span>
+      <div class="border-glow-inner">
+        <div class="work-card__visual">
+          <div class="work-card__visual-bg"
+            style="--card-gradient: linear-gradient(135deg, rgba(139,92,246,0.15) 0%, rgba(8,8,8,0.7) 100%)">
+          </div>
+          <img
+            class="work-card__thumb"
+            src="${metadata.thumbnail}"
+            alt="${metadata.title}"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="work-card__play" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+          <div class="work-card__overlay">
+            <span class="work-card__cta">Watch ${isShorts ? 'Short' : 'Video'} →</span>
+          </div>
         </div>
-        <img
-          class="work-card__thumb"
-          src="${metadata.thumbnail}"
-          alt="${metadata.title}"
-          loading="lazy"
-          decoding="async"
-        />
-        <div class="work-card__play" aria-hidden="true">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path d="M8 5v14l11-7z"/>
-          </svg>
-        </div>
-        <div class="work-card__overlay">
-          <span class="work-card__cta">Watch ${isShorts ? 'Short' : 'Video'} →</span>
-        </div>
-      </div>
-      <div class="work-card__content">
-        <div class="work-card__meta">
-          <span class="work-card__category">${video.category}</span>
-        </div>
-        <h3 class="work-card__title">${metadata.title}</h3>
-        <div class="work-card__footer">
-          <span class="work-card__role">${video.role}</span>
-          ${metadata.channel ? `<span class="work-card__channel">${metadata.channel}</span>` : ''}
+        <div class="work-card__content">
+          <div class="work-card__meta">
+            <span class="work-card__category">${video.category}</span>
+          </div>
+          <h3 class="work-card__title">${metadata.title}</h3>
+          <div class="work-card__footer">
+            <span class="work-card__role">${video.role}</span>
+            ${metadata.channel ? `<span class="work-card__channel">${metadata.channel}</span>` : ''}
+          </div>
         </div>
       </div>
     `;
+
+    article.addEventListener('pointermove', handlePointerMove);
 
     return article;
   }
@@ -511,17 +694,113 @@
     });
   }
 
+  // ─── HEADER INIT — OPTICAL GLASS LENS ───
+  function initHeader() {
+    const header = document.getElementById('site-header');
+    const glass = header?.querySelector('.header__glass');
+    const navLinks = document.querySelectorAll('.nav__link');
+    const mobileOverlay = document.getElementById('nav-mobile');
+    const toggleBtn = document.getElementById('nav-toggle');
+
+    if (!header || !glass) return;
+
+    let ticking = false;
+
+    // ── Scroll behaviour ──────────────────────────────────────────
+    // 1. Toggle .header--scrolled for subtle shadow/opacity shift
+    // 2. Drive --scroll-reflection: a CSS custom property that
+    //    moves a faint horizontal light band across the glass,
+    //    simulating an environment reflection on a curved lens.
+    const onScroll = () => {
+      const y = window.scrollY;
+      // Scrolled state
+      header.classList.toggle('header--scrolled', y > 40);
+
+      // Internal reflection position (0 → 1 over first 800px)
+      const reflectionPos = Math.min(y / 800, 1);
+      glass.style.setProperty('--scroll-reflection', reflectionPos.toFixed(3));
+
+      ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(onScroll);
+        ticking = true;
+      }
+    }, { passive: true });
+
+    // ── Cursor highlight ──────────────────────────────────────────
+    // The glass subtly brightens near the mouse, simulating
+    // light refraction at the cursor angle on a curved surface.
+    glass.addEventListener('mousemove', (e) => {
+      const rect = glass.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width).toFixed(3);
+      const y = ((e.clientY - rect.top) / rect.height).toFixed(3);
+      glass.style.setProperty('--cursor-x', x);
+      glass.style.setProperty('--cursor-y', y);
+    });
+    glass.addEventListener('mouseleave', () => {
+      glass.style.removeProperty('--cursor-x');
+      glass.style.removeProperty('--cursor-y');
+    });
+
+    // ── Active link tracking ──────────────────────────────────────
+    const sections = document.querySelectorAll('section[id]');
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -60% 0px', threshold: 0 });
+    sections.forEach(sec => sectionObserver.observe(sec));
+
+    // ── Mobile toggle ─────────────────────────────────────────────
+    if (toggleBtn && mobileOverlay) {
+      toggleBtn.addEventListener('click', () => {
+        const isOpen = mobileOverlay.classList.toggle('open');
+        toggleBtn.classList.toggle('open', isOpen);
+        toggleBtn.setAttribute('aria-label', isOpen ? 'Close menu' : 'Menu');
+        mobileOverlay.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+      });
+
+      mobileOverlay.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileOverlay.classList.remove('open');
+          toggleBtn.classList.remove('open');
+          toggleBtn.setAttribute('aria-label', 'Menu');
+          mobileOverlay.setAttribute('aria-hidden', 'true');
+        });
+      });
+    }
+  }
+
+
+  // Removed legacy Gooey Nav implementation – replaced by initHeader.
+
+
+  // Dock component removed – not needed for the new navigation.
+
+
 
   // ─── INIT ───
   function init() {
     initScrollReveal();
-    initNav();
+    initHeader(); // new premium header init
     initCompTyping();
     initFrameCounter();
     initRenderProgress();
     initWaveform();
     initSkillBars();
     initSmoothScroll();
+
+    // Old components removed
+    // initGooeyNav();
+    // initDock();
 
     // Generate portfolio cards from YouTube data
     renderPortfolio();

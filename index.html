@@ -32,29 +32,56 @@
   <div class="grain-overlay" aria-hidden="true"></div>
 
 
-  <!-- ═══ NAVIGATION ═══ -->
-  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
-    <span class="nav__brand">ADITYA</span>
-    <div class="nav__links">
-      <a href="#work" class="nav__link">Work</a>
-      <a href="#process" class="nav__link">Process</a>
-      <a href="#skills" class="nav__link">Skills</a>
-      <a href="#about" class="nav__link">About</a>
-      <a href="#contact" class="nav__link">Contact</a>
+  <!-- ═══ HEADER / NAVIGATION ═══ -->
+<header class="header" id="site-header">
+  <!-- SVG filter: optical lens distortion + chromatic aberration -->
+  <svg class="sr-only" aria-hidden="true" style="position:absolute;width:0;height:0">
+    <defs>
+      <filter id="lens-warp" x="-5%" y="-5%" width="110%" height="110%">
+        <!-- Subtle turbulence for organic glass imperfection -->
+        <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="3" result="warp"/>
+        <!-- Very mild displacement — lens bend, not distortion -->
+        <feDisplacementMap in="SourceGraphic" in2="warp" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="displaced"/>
+        <!-- Chromatic aberration: split R channel slightly -->
+        <feOffset in="displaced" dx="0.4" dy="0" result="redShift"/>
+        <feOffset in="displaced" dx="-0.4" dy="0" result="blueShift"/>
+        <feBlend in="redShift" in2="blueShift" mode="screen" result="aberration"/>
+        <feBlend in="aberration" in2="displaced" mode="normal"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="header__inner">
+    <div class="header__glass">
+      <!-- Rim light: Fresnel edge highlights (decorative only) -->
+      <div class="glass-rim" aria-hidden="true"></div>
+      <a href="#" class="header__brand" aria-label="Home" id="logo-link">ADITYA</a>
+      <nav class="nav" aria-label="Main navigation" id="main-nav">
+        <ul class="nav__links">
+          <li><a href="#work" class="nav__link" id="nav-work">Work</a></li>
+          <li><a href="#process" class="nav__link" id="nav-process">Process</a></li>
+          <li><a href="#skills" class="nav__link" id="nav-skills">Skills</a></li>
+          <li><a href="#about" class="nav__link" id="nav-about">About</a></li>
+          <li><a href="#contact" class="nav__link" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Menu" id="nav-toggle">
       <span class="nav-toggle__line"></span>
       <span class="nav-toggle__line"></span>
     </button>
-  </nav>
+  </div>
+</header>
 
   <!-- Mobile overlay -->
   <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
-    <a href="#work" class="nav-mobile__link">Work</a>
-    <a href="#process" class="nav-mobile__link">Process</a>
-    <a href="#skills" class="nav-mobile__link">Skills</a>
-    <a href="#about" class="nav-mobile__link">About</a>
-    <a href="#contact" class="nav-mobile__link">Contact</a>
+    <div class="nav-mobile__inner">
+      <a href="#work" class="nav-mobile__link">Work</a>
+      <a href="#process" class="nav-mobile__link">Process</a>
+      <a href="#skills" class="nav-mobile__link">Skills</a>
+      <a href="#about" class="nav-mobile__link">About</a>
+      <a href="#contact" class="nav-mobile__link">Contact</a>
+    </div>
   </div>
 
 
@@ -463,9 +490,7 @@
     </div>
   </footer>
 
-
   <!-- JavaScript -->
   <script src="js/main.js"></script>
 </body>
-
 </html>
