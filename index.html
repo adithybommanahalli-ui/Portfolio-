@@ -7,9 +7,10 @@
   <title>ADITYA — Video Editor & Visual Storyteller</title>
   <meta name="description"
     content="Portfolio of ADITYA — a video editor, and visual storyteller crafting cinematic experiences with precision and emotion.">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#0D0A1F">
 
   <!-- Favicon -->
+  <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||"dark");document.documentElement.setAttribute("data-palette",localStorage.getItem("palette")||"violet")}catch(e){document.documentElement.setAttribute("data-theme","dark");document.documentElement.setAttribute("data-palette","violet")}</script>
   <link rel="apple-touch-icon" sizes="180x180" href="asset/favicon_io/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="asset/favicon_io/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="asset/favicon_io/favicon-16x16.png">
@@ -18,15 +19,15 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="is-loading">
+  <div class="preload" id="preload" aria-hidden="true"><div class="preload__tc" id="preload-tc">00:00:00:00</div><div class="preload__bar"><i id="preload-bar"></i></div></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span id="cursor-label"></span></div>
 
   <!-- ═══ FILM GRAIN OVERLAY ═══ -->
   <div class="grain-overlay" aria-hidden="true"></div>
@@ -66,6 +67,11 @@
         </ul>
       </nav>
     </div>
+    <button class="palette-toggle" id="palette-toggle" type="button" aria-label="Change colour palette"><span class="palette-dot"></span><span class="palette-name" id="palette-name" aria-live="polite"></span></button>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
     <button class="nav-toggle" aria-label="Menu" id="nav-toggle">
       <span class="nav-toggle__line"></span>
       <span class="nav-toggle__line"></span>
@@ -87,6 +93,7 @@
 
   <!-- ═══ HERO ═══ -->
   <section class="hero" id="hero">
+    <div class="hero__reel" id="hero-reel" aria-hidden="true"></div>
     <div class="container">
       <div class="hero__grid">
 
@@ -163,25 +170,25 @@
             <div class="comp-layers">
               <div class="comp-layer">
                 <span class="comp-layer__eye">◉</span>
-                <span class="comp-layer__color" style="--layer-color: #8B5CF6"></span>
+                <span class="comp-layer__color" style="--layer-color: var(--violet)"></span>
                 <span class="comp-layer__name">Main Title</span>
                 <span class="comp-layer__type">Text</span>
               </div>
               <div class="comp-layer">
                 <span class="comp-layer__eye">◉</span>
-                <span class="comp-layer__color" style="--layer-color: #3B82F6"></span>
+                <span class="comp-layer__color" style="--layer-color: var(--teal)"></span>
                 <span class="comp-layer__name">Color Grade</span>
                 <span class="comp-layer__type">Adj</span>
               </div>
               <div class="comp-layer">
                 <span class="comp-layer__eye">◉</span>
-                <span class="comp-layer__color" style="--layer-color: #F59E0B"></span>
+                <span class="comp-layer__color" style="--layer-color: var(--text)"></span>
                 <span class="comp-layer__name">Hero_Footage_v3.mov</span>
                 <span class="comp-layer__type">Footage</span>
               </div>
               <div class="comp-layer">
                 <span class="comp-layer__eye">◉</span>
-                <span class="comp-layer__color" style="--layer-color: #10B981"></span>
+                <span class="comp-layer__color" style="--layer-color: var(--dim)"></span>
                 <span class="comp-layer__name">Ambient_Score.wav</span>
                 <span class="comp-layer__type">Audio</span>
               </div>
@@ -204,23 +211,23 @@
               <div class="comp-bezier" aria-hidden="true">
                 <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <!-- Grid lines -->
-                  <line x1="0" y1="15" x2="120" y2="15" stroke="#2A2A2A" stroke-width="0.5" />
-                  <line x1="0" y1="30" x2="120" y2="30" stroke="#2A2A2A" stroke-width="0.5" />
-                  <line x1="0" y1="45" x2="120" y2="45" stroke="#2A2A2A" stroke-width="0.5" />
-                  <line x1="30" y1="0" x2="30" y2="60" stroke="#2A2A2A" stroke-width="0.5" />
-                  <line x1="60" y1="0" x2="60" y2="60" stroke="#2A2A2A" stroke-width="0.5" />
-                  <line x1="90" y1="0" x2="90" y2="60" stroke="#2A2A2A" stroke-width="0.5" />
+                  <line x1="0" y1="15" x2="120" y2="15" style="stroke:var(--line)" stroke-width="0.5" />
+                  <line x1="0" y1="30" x2="120" y2="30" style="stroke:var(--line)" stroke-width="0.5" />
+                  <line x1="0" y1="45" x2="120" y2="45" style="stroke:var(--line)" stroke-width="0.5" />
+                  <line x1="30" y1="0" x2="30" y2="60" style="stroke:var(--line)" stroke-width="0.5" />
+                  <line x1="60" y1="0" x2="60" y2="60" style="stroke:var(--line)" stroke-width="0.5" />
+                  <line x1="90" y1="0" x2="90" y2="60" style="stroke:var(--line)" stroke-width="0.5" />
                   <!-- Bezier curve -->
-                  <path d="M 8,52 C 28,52 92,8 112,8" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M 8,52 C 28,52 92,8 112,8" style="stroke:var(--violet)" stroke-width="1.5" stroke-linecap="round" />
                   <!-- Control handles -->
-                  <line x1="8" y1="52" x2="28" y2="52" stroke="#8F8F95" stroke-width="0.7" stroke-dasharray="2 2" />
-                  <line x1="92" y1="8" x2="112" y2="8" stroke="#8F8F95" stroke-width="0.7" stroke-dasharray="2 2" />
+                  <line x1="8" y1="52" x2="28" y2="52" style="stroke:var(--mute)" stroke-width="0.7" stroke-dasharray="2 2" />
+                  <line x1="92" y1="8" x2="112" y2="8" style="stroke:var(--mute)" stroke-width="0.7" stroke-dasharray="2 2" />
                   <!-- Handle points -->
-                  <circle cx="28" cy="52" r="2.5" fill="#8B5CF6" />
-                  <circle cx="92" cy="8" r="2.5" fill="#8B5CF6" />
+                  <circle cx="28" cy="52" r="2.5" style="fill:var(--violet)" />
+                  <circle cx="92" cy="8" r="2.5" style="fill:var(--violet)" />
                   <!-- Anchor points -->
-                  <circle cx="8" cy="52" r="3" fill="#F5F5F5" />
-                  <circle cx="112" cy="8" r="3" fill="#F5F5F5" />
+                  <circle cx="8" cy="52" r="3" style="fill:var(--text)" />
+                  <circle cx="112" cy="8" r="3" style="fill:var(--text)" />
                 </svg>
               </div>
             </div>
@@ -244,6 +251,7 @@
       </div>
 
       <!-- Cards generated dynamically by main.js -->
+      <div class="work-filters" id="work-filters" role="group" aria-label="Filter work by category"></div>
       <div class="work-grid" id="work-grid"></div>
 
       <!-- Video Modal -->
@@ -269,7 +277,7 @@
         <h2 class="heading-section">From idea to final render.</h2>
       </div>
 
-      <div class="process-timeline" data-reveal data-reveal-delay="1">
+      <div class="process-timeline" id="process-track">
 
         <div class="process-node">
           <div class="process-node__dot"></div>
@@ -489,6 +497,8 @@
       </div>
     </div>
   </footer>
+
+  <div class="tl" id="tl" aria-hidden="true"><span class="tl__tc" id="tl-tc">00:00:00:00</span><div class="tl__track" id="tl-track"><div class="tl__fill" id="tl-fill"></div><div class="tl__head" id="tl-head"></div></div></div>
 
   <!-- JavaScript -->
   <script src="js/main.js"></script>

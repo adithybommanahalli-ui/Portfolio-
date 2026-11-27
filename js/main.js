@@ -316,6 +316,8 @@
     const edge = getEdgeProximity(card, x, y);
     const angle = getCursorAngle(card, x, y);
 
+    card.style.setProperty('--mx', x + 'px');
+    card.style.setProperty('--my', y + 'px');
     card.style.setProperty('--edge-proximity', (edge * 100).toFixed(3));
     card.style.setProperty('--cursor-angle', `${angle.toFixed(3)}deg`);
   };
@@ -329,6 +331,7 @@
     article.setAttribute('data-reveal', '');
     article.setAttribute('data-reveal-delay', (index % 2) + 1);
     article.setAttribute('data-video-id', videoId);
+    article.setAttribute('data-category', video.category);
     article.setAttribute('data-video-url', video.url);
 
     // Determine if this is a Shorts video (vertical)
@@ -339,7 +342,7 @@
       <div class="border-glow-inner">
         <div class="work-card__visual">
           <div class="work-card__visual-bg"
-            style="--card-gradient: linear-gradient(135deg, rgba(139,92,246,0.15) 0%, rgba(8,8,8,0.7) 100%)">
+            style="--card-gradient: linear-gradient(135deg, rgba(var(--accent-rgb),0.16) 0%, rgba(var(--bg-rgb),0.7) 100%)">
           </div>
           <img
             class="work-card__thumb"
@@ -354,7 +357,7 @@
             </svg>
           </div>
           <div class="work-card__overlay">
-            <span class="work-card__cta">Watch ${isShorts ? 'Short' : 'Video'} →</span>
+            <span class="work-card__cta">Watch ${isShorts ? 'Short' : 'Video'}</span>
           </div>
         </div>
         <div class="work-card__content">
@@ -388,7 +391,8 @@
 
     if (!modal) return;
 
-    function openModal(videoId) {
+    function openModal(videoId, isShort) {
+      modal.classList.toggle('is-short', !!isShort);
       player.innerHTML = `<iframe
         src="https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0"
         allow="autoplay; encrypted-media; fullscreen"
@@ -452,13 +456,14 @@
 
       // Click handler — open modal
       card.addEventListener('click', () => {
-        openModal(id);
+        openModal(id, video.url.includes('/shorts/'));
       });
 
       fragment.appendChild(card);
     });
 
     grid.appendChild(fragment);
+    initFilters(grid);
 
     // Re-init scroll reveal for the newly created cards
     initScrollReveal();
@@ -468,6 +473,7 @@
   // ─── SCROLL REVEAL ───
   // Uses IntersectionObserver to add .revealed class
   function initScrollReveal() {
+    if (!loaded) return;
     const elements = document.querySelectorAll('[data-reveal]:not(.revealed)');
     if (!elements.length) return;
 
@@ -787,10 +793,259 @@
 
 
 
+  /* ═══ MOTION LAYER ═══ */
+  let loaded = false;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tc = (p, total) => {
+    const f = Math.floor(p * total * 24);
+    const pad = (n) => String(n).padStart(2, '0');
+    return `${pad(Math.floor(f / 86400))}:${pad(Math.floor(f / 1440) % 60)}:${pad(Math.floor(f / 24) % 60)}:${pad(f % 24)}`;
+  };
+  const thumbs = () => videos.map((v) => getVideoId(v.url)).filter(Boolean)
+    .map((id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`);
+
+  function runPreloader() {
+    const el = document.getElementById('preload');
+    const bar = document.getElementById('preload-bar');
+    const t = document.getElementById('preload-tc');
+    const done = () => {
+      loaded = true;
+      document.body.classList.remove('is-loading');
+      el && el.classList.add('done');
+      initScrollReveal();
+    };
+    if (!el || reduce) { if (el) el.remove(); return done(); }
+    const start = performance.now(), dur = 1300;
+    (function tick(now) {
+      const p = Math.min((now - start) / dur, 1);
+      bar.style.width = p * 100 + '%';
+      t.textContent = tc(p, 1);
+      if (p < 1) requestAnimationFrame(tick); else { done(); setTimeout(() => el.remove(), 1000); }
+    })(start);
+  }
+
+  function initCursor() {
+    const c = document.getElementById('cursor');
+    if (!c || !matchMedia('(pointer: fine)').matches) return;
+    const label = document.getElementById('cursor-label');
+    let x = innerWidth / 2, y = innerHeight / 2, cx = x, cy = y;
+    addEventListener('pointermove', (e) => { x = e.clientX; y = e.clientY; });
+    (function loop() {
+      cx += (x - cx) * 0.22; cy += (y - cy) * 0.22;
+      c.style.transform = `translate(${cx}px,${cy}px)`;
+      requestAnimationFrame(loop);
+    })();
+    document.addEventListener('pointerover', (e) => {
+      const card = e.target.closest('.work-card');
+      const link = e.target.closest('a,button,.chip');
+      c.classList.toggle('is-play', !!card);
+      c.classList.toggle('is-link', !card && !!link);
+      label.textContent = card ? 'Play' : '';
+    });
+  }
+
+  function initHeroReel() {
+    const reel = document.getElementById('hero-reel');
+    const frame = document.querySelector('.comp-preview__frame');
+    const list = thumbs();
+    if (reel) {
+      const cols = innerWidth < 900 ? 3 : 7;
+      for (let c = 0; c < cols; c++) {
+        const col = document.createElement('div');
+        col.className = 'reel-col';
+        const set = list.filter((_, i) => i % cols === c);
+        const items = set.length ? set : list.slice(0, 4);
+        col.innerHTML = [...items, ...items].map((s) => `<img src="${s}" alt="" loading="lazy">`).join('');
+        reel.appendChild(col);
+      }
+    }
+    if (frame) {
+      const picks = list.slice(0, 8);
+      const imgs = picks.map((s, i) => {
+        const im = document.createElement('img');
+        im.src = s; im.alt = ''; im.decoding = 'async';
+        frame.insertBefore(im, frame.firstChild);
+        return im;
+      });
+      let i = 0;
+      const show = () => {
+        imgs.forEach((im, k) => { im.classList.remove('on'); });
+        void frame.offsetWidth;
+        imgs[i % imgs.length].classList.add('on');
+        i++;
+      };
+      show();
+      if (!reduce) setInterval(show, 5000);
+    }
+  }
+
+  function initTimelineBar() {
+    const track = document.getElementById('tl-track');
+    const head = document.getElementById('tl-head');
+    const fill = document.getElementById('tl-fill');
+    const out = document.getElementById('tl-tc');
+    if (!track) return;
+    const names = { hero: 'Intro', work: 'Work', process: 'Process', skills: 'Skills', about: 'About', contact: 'Contact' };
+    const secs = [...document.querySelectorAll('section[id]')];
+    const build = () => {
+      track.querySelectorAll('.tl__clip').forEach((n) => n.remove());
+      const max = document.documentElement.scrollHeight - innerHeight;
+      secs.forEach((s) => {
+        const clip = document.createElement('div');
+        clip.className = 'tl__clip';
+        clip.style.left = Math.min(s.offsetTop / max, 1) * 100 + '%';
+        clip.textContent = names[s.id] || s.id;
+        track.appendChild(clip);
+      });
+    };
+    const update = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const p = max > 0 ? Math.min(scrollY / max, 1) : 0;
+      head.style.left = p * 100 + '%';
+      fill.style.width = p * 100 + '%';
+      out.textContent = tc(p, 300);
+    };
+    addEventListener('scroll', update, { passive: true });
+    addEventListener('resize', () => { build(); update(); });
+    setTimeout(build, 1500); setTimeout(build, 4000); build(); update();
+    // scrub the page by dragging the bar
+    const seek = (e) => {
+      const r = track.getBoundingClientRect();
+      const p = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1);
+      scrollTo({ top: p * (document.documentElement.scrollHeight - innerHeight), behavior: 'auto' });
+    };
+    track.parentElement.style.pointerEvents = 'auto';
+    track.addEventListener('pointerdown', (e) => { track.setPointerCapture(e.pointerId); seek(e); track.onpointermove = seek; });
+    track.addEventListener('pointerup', () => { track.onpointermove = null; });
+  }
+
+  function initFilters(grid) {
+    const box = document.getElementById('work-filters');
+    if (!box || box.children.length) return;
+    const cats = [...new Set(videos.map((v) => v.category))];
+    const mk = (label, cat) => {
+      const b = document.createElement('button');
+      b.className = 'chip'; b.type = 'button'; b.textContent = label;
+      b.setAttribute('aria-pressed', cat === 'all');
+      b.addEventListener('click', () => {
+        box.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', c === b));
+        grid.querySelectorAll('.work-card').forEach((card) => {
+          card.classList.toggle('is-hidden', cat !== 'all' && card.dataset.category !== cat);
+        });
+      });
+      box.appendChild(b);
+    };
+    mk('All', 'all');
+    cats.forEach((c) => mk(c, c));
+    box.classList.add('revealed');
+  }
+
+  function initProcessScroll() {
+    const sec = document.getElementById('process');
+    const track = document.getElementById('process-track');
+    if (!sec || !track) return;
+    const nodes = [...track.querySelectorAll('.process-node')];
+    const wide = () => matchMedia('(min-width: 900px)').matches && !reduce;
+    const update = () => {
+      if (!wide()) { track.style.removeProperty('--px'); return; }
+      const r = sec.getBoundingClientRect();
+      const p = Math.min(Math.max(-r.top / (sec.offsetHeight - innerHeight), 0), 1);
+      const dist = Math.max(track.scrollWidth - (innerWidth - 2 * parseFloat(getComputedStyle(sec.firstElementChild).paddingLeft)), 0);
+      track.style.setProperty('--px', -p * dist + 'px');
+      const idx = Math.min(nodes.length - 1, Math.floor(p * nodes.length * 0.999));
+      nodes.forEach((n, i) => n.classList.toggle('is-active', i === idx));
+    };
+    addEventListener('scroll', update, { passive: true });
+    addEventListener('resize', update); update();
+  }
+
+  function initAboutMotion() {
+    const q = document.querySelector('.about-quote');
+    const img = document.querySelector('.about-portrait');
+    if (q) {
+      q.innerHTML = q.textContent.trim().split(/\s+/).map((w) => `<span class="w">${w}</span>`).join(' ');
+    }
+    const words = q ? [...q.querySelectorAll('.w')] : [];
+    const update = () => {
+      if (words.length) {
+        const r = q.getBoundingClientRect();
+        const p = Math.min(Math.max((innerHeight * 0.85 - r.top) / (innerHeight * 0.55), 0), 1);
+        words.forEach((w, i) => w.classList.toggle('lit', i / words.length < p));
+      }
+      if (img && !reduce) {
+        const r = img.parentElement.getBoundingClientRect();
+        const p = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+        img.style.setProperty('--py', (p * -6).toFixed(2) + '%');
+      }
+    };
+    addEventListener('scroll', update, { passive: true }); update();
+  }
+
+  function initMagnetic() {
+    if (!matchMedia('(pointer: fine)').matches || reduce) return;
+    document.querySelectorAll('.btn, .contact__email, .contact__social').forEach((el) => {
+      el.addEventListener('pointermove', (e) => {
+        const r = el.getBoundingClientRect();
+        el.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.18}px,${(e.clientY - r.top - r.height / 2) * 0.28}px)`;
+      });
+      el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+    });
+  }
+
+  function initTheme() {
+    const btn = document.getElementById('theme-toggle');
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const root = document.documentElement;
+    const apply = (t) => {
+      root.setAttribute('data-theme', t);
+      if (meta) meta.setAttribute('content', getComputedStyle(root).getPropertyValue('--bg').trim());
+      if (btn) btn.setAttribute('aria-label', t === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+    };
+    apply(root.getAttribute('data-theme') || 'dark');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.classList.add('theme-anim');
+      apply(next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      setTimeout(() => root.classList.remove('theme-anim'), 600);
+    });
+  }
+
+  function initPalette() {
+    const btn = document.getElementById('palette-toggle');
+    const label = document.getElementById('palette-name');
+    const root = document.documentElement;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const list = [['violet', 'Violet & Mint'], ['coral', 'Coral Sunset'], ['ocean', 'Ocean Cyan'], ['lime', 'Forest Lime']];
+    if (!btn) return;
+    let timer;
+    btn.addEventListener('click', () => {
+      const cur = list.findIndex((p) => p[0] === root.getAttribute('data-palette'));
+      const next = list[(cur + 1) % list.length];
+      root.classList.add('theme-anim');
+      root.setAttribute('data-palette', next[0]);
+      try { localStorage.setItem('palette', next[0]); } catch (e) {}
+      if (meta) meta.setAttribute('content', getComputedStyle(root).getPropertyValue('--bg').trim());
+      label.textContent = next[1];
+      label.classList.add('show');
+      clearTimeout(timer);
+      timer = setTimeout(() => { label.classList.remove('show'); root.classList.remove('theme-anim'); }, 1800);
+    });
+  }
+
   // ─── INIT ───
   function init() {
-    initScrollReveal();
+    initTheme();
+    initPalette();
+    runPreloader();
     initHeader(); // new premium header init
+    initCursor();
+    initHeroReel();
+    initTimelineBar();
+    initProcessScroll();
+    initAboutMotion();
+    initMagnetic();
     initCompTyping();
     initFrameCounter();
     initRenderProgress();
