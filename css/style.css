@@ -176,7 +176,7 @@ section{position:relative}
 .work-card__play svg{width:16px;fill:#fff}
 .work-card__content{padding:1rem 1.1rem 1.15rem}
 .work-card__category{font:400 .72rem/1 var(--mono);color:var(--teal)}
-.work-card__title{font:700 1.3rem/1.1 var(--display);letter-spacing:.01em;margin:.55rem 0 .7rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.work-card__title{font:700 1.3rem/1.1 var(--display);letter-spacing:.01em;margin:.55rem 0 .7rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .work-card__footer{display:flex;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--mute)}
 .work-card__channel{color:var(--dim)}
 
@@ -187,10 +187,15 @@ section{position:relative}
 .video-modal__container{position:relative;width:min(1100px,92vw);transform:scale(.94);transition:transform .45s var(--ease)}
 .video-modal.open .video-modal__container{transform:none}
 .video-modal.is-short .video-modal__container{width:min(420px,92vw)}
+.video-modal__bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.75rem}
+.video-modal__title{font:600 .95rem/1.3 var(--sans);color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
+.video-modal__actions{display:flex;align-items:center;gap:.75rem;flex:none}
+.video-modal__drive{font:400 .78rem/1 var(--mono);color:rgba(255,255,255,.78);padding:.45rem .8rem;border:1px solid rgba(255,255,255,.22);border-radius:999px;transition:color .25s,border-color .25s}
+.video-modal__drive:hover{color:#fff;border-color:rgba(255,255,255,.55)}
 .video-modal__player{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
 .video-modal.is-short .video-modal__player{aspect-ratio:9/16;max-height:82vh;margin-inline:auto}
-.video-modal__player iframe{width:100%;height:100%;border:0}
-.video-modal__close{position:absolute;right:0;top:-3rem;font-size:2rem;line-height:1;width:44px;height:44px}
+.video-modal__player iframe,.video-modal__player video{width:100%;height:100%;border:0;display:block;object-fit:contain;background:#000}
+.video-modal__close{font-size:2rem;line-height:1;width:44px;height:44px;color:#fff;display:grid;place-items:center}
 
 /* Process: pinned, scroll drives the track */
 .process-timeline{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
