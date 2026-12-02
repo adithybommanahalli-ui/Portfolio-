@@ -27,7 +27,7 @@
       title: 'NKPC Electronics Harihara, Davangere — Motion Poster',
       url: 'https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing',
       timestamp: '0:12',
-      thumbnail: 'thumbnail/02_1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9.jpg',
+      thumbnail: 'thumbnail/02_1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9.png',
       category: 'Motion Posters / Motion Graphics',
       role: 'Editor'
     },
