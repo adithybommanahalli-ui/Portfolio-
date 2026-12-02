@@ -17,6 +17,7 @@
       title: 'Documentary Edit on G Mallikarjunappa — About His Life',
       url: 'https://drive.google.com/file/d/1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ/view?usp=sharing',
       timestamp: '4:31',
+      thumbnail: 'thumbnail/01_1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ.jpg',
       category: 'Documentary',
       role: 'Editor'
     },
@@ -26,6 +27,7 @@
       title: 'NKPC Electronics Harihara, Davangere — Motion Poster',
       url: 'https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing',
       timestamp: '0:12',
+      thumbnail: 'thumbnail/02_1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9.jpg',
       category: 'Motion Posters / Motion Graphics',
       role: 'Editor'
     },
@@ -33,6 +35,7 @@
       title: 'Orange Motors Davangere — Tips for Car to Last Longer',
       url: 'https://drive.google.com/file/d/1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl/view?usp=sharing',
       timestamp: '0:04',
+      thumbnail: 'thumbnail/03_1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl.jpg',
       category: 'Motion Posters / Motion Graphics',
       role: 'Editor'
     },
@@ -40,6 +43,7 @@
       title: 'Pointers Motion Graphics Edit — On Your SMSF Details',
       url: 'https://drive.google.com/file/d/1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr/view?usp=sharing',
       timestamp: '0:01',
+      thumbnail: 'thumbnail/04_1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr.jpg',
       category: 'Motion Posters / Motion Graphics',
       role: 'Editor'
     },
@@ -47,6 +51,7 @@
       title: 'Pointers Motion Graphics Edit — Super Is Frozen in SMSF',
       url: 'https://drive.google.com/file/d/1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s/view?usp=sharing',
       timestamp: '0:02',
+      thumbnail: 'thumbnail/05_1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s.jpg',
       category: 'Motion Posters / Motion Graphics',
       role: 'Editor'
     },
@@ -54,6 +59,7 @@
       title: 'Shri Sharada Healthcare — Motion Graphics on Pregnant Women Healthcare',
       url: 'https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing',
       timestamp: '0:02',
+      thumbnail: 'thumbnail/06_1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl.jpg',
       category: 'Motion Posters / Motion Graphics',
       role: 'Editor'
     },
@@ -63,6 +69,7 @@
       title: 'Anand PU College Davangere — Anandothsava 2026 (Delight Event Management)',
       url: 'https://drive.google.com/file/d/1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH/view?usp=sharing',
       timestamp: '0:07',
+      thumbnail: 'thumbnail/07_1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH.jpg',
       category: 'Events / Functions',
       role: 'Editor'
     },
@@ -70,6 +77,7 @@
       title: 'Client Satyanarayan Pooje Function Edit',
       url: 'https://drive.google.com/file/d/1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz/view?usp=sharing',
       timestamp: '0:03',
+      thumbnail: 'thumbnail/08_1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz.jpg',
       category: 'Events / Functions',
       role: 'Editor'
     },
@@ -79,6 +87,7 @@
       title: 'Lord Jagannath Rath Yatra Edit',
       url: 'https://drive.google.com/file/d/1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL/view?usp=sharing',
       timestamp: '0:16',
+      thumbnail: 'thumbnail/09_1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL.jpg',
       category: 'Reels',
       role: 'Editor'
     },
@@ -86,6 +95,7 @@
       title: 'Neymar Jr Edit with Great Transitions & Effects',
       url: 'https://drive.google.com/file/d/10i6hzmrNncV70ltz33692yCkB-tZPxoZ/view?usp=sharing',
       timestamp: '0:02',
+      thumbnail: 'thumbnail/10_10i6hzmrNncV70ltz33692yCkB-tZPxoZ.jpg',
       category: 'Reels',
       role: 'Editor'
     },
@@ -93,6 +103,7 @@
       title: 'RCB 2026 Squad — Money Heist Inspired Edit',
       url: 'https://drive.google.com/file/d/1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5/view?usp=sharing',
       timestamp: '0:01',
+      thumbnail: 'thumbnail/11_1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5.jpg',
       category: 'Reels',
       role: 'Editor'
     },
@@ -100,6 +111,7 @@
       title: 'Best Team in IPL — RCB Edit',
       url: 'https://drive.google.com/file/d/1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH/view?usp=sharing',
       timestamp: '0:06',
+      thumbnail: 'thumbnail/12_1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH.jpg',
       category: 'Reels',
       role: 'Editor'
     },
@@ -107,6 +119,7 @@
       title: 'Chatrapathi Shivaji Edit',
       url: 'https://drive.google.com/file/d/1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB/view?usp=sharing',
       timestamp: '0:10',
+      thumbnail: 'thumbnail/13_1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB.jpg',
       category: 'Reels',
       role: 'Editor'
     },
@@ -114,6 +127,7 @@
       title: 'Chatrapathi Shivaji Maharaj Edit',
       url: 'https://drive.google.com/file/d/1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa/view?usp=sharing',
       timestamp: '0:10',
+      thumbnail: 'thumbnail/14_1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa.jpg',
       category: 'Reels',
       role: 'Editor'
     },
@@ -121,6 +135,7 @@
       title: 'Tarakeshwara Temple Hangal Edit',
       url: 'https://drive.google.com/file/d/16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-/view?usp=sharing',
       timestamp: '0:07',
+      thumbnail: 'thumbnail/15_16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-.jpg',
       category: 'Reels',
       role: 'Editor'
     },
@@ -130,6 +145,7 @@
       title: 'Winners Career Academy — Govt Exams 2026',
       url: 'https://drive.google.com/file/d/19gHz5Q7_pgYW-DLmua0kVv3ron629gcj/view?usp=sharing',
       timestamp: '0:01',
+      thumbnail: 'thumbnail/16_19gHz5Q7_pgYW-DLmua0kVv3ron629gcj.jpg',
       category: 'Educational',
       role: 'Editor'
     },
@@ -137,6 +153,7 @@
       title: 'INSD Davangere — Fashion Designing Faculty Explaining INSD System',
       url: 'https://drive.google.com/file/d/1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_/view?usp=sharing',
       timestamp: '0:09',
+      thumbnail: 'thumbnail/17_1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_.jpg',
       category: 'Educational',
       role: 'Editor'
     },
@@ -146,6 +163,7 @@
       title: 'Supreme Computers Davangere — CCTV Camera Promotion',
       url: 'https://drive.google.com/file/d/1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx/view?usp=sharing',
       timestamp: '0:02',
+      thumbnail: 'thumbnail/18_1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx.jpg',
       category: 'Commercial',
       role: 'Editor'
     },
@@ -153,6 +171,7 @@
       title: 'New Shop Owner Feedback on Ambika Furnitures, Ratnakala Interiors',
       url: 'https://drive.google.com/file/d/1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx/view?usp=sharing',
       timestamp: '0:09',
+      thumbnail: 'thumbnail/19_1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx.jpg',
       category: 'Commercial',
       role: 'Editor'
     },
@@ -160,6 +179,7 @@
       title: 'Client Feedback on Ambika Furnitures, Ratnakala Interiors (House)',
       url: 'https://drive.google.com/file/d/1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH/view?usp=sharing',
       timestamp: '0:07',
+      thumbnail: 'thumbnail/20_1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH.jpg',
       category: 'Commercial',
       role: 'Editor'
     },
@@ -169,6 +189,7 @@
       title: 'Hotel Pumerai Honnavar — Workers Intro',
       url: 'https://drive.google.com/file/d/1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj/view?usp=sharing',
       timestamp: '0:00',
+      thumbnail: 'thumbnail/21_1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -176,6 +197,7 @@
       title: 'Hotel Pumerai Honnavar — Delicious Rasmalai Edit (Eno Eno Aagide)',
       url: 'https://drive.google.com/file/d/1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK/view?usp=sharing',
       timestamp: '0:02',
+      thumbnail: 'thumbnail/22_1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -183,6 +205,7 @@
       title: 'Hotel Pumerai Honnavar — Delicious Rasmalai Edit (Hum Tere Pyar Mein Sara Aalam)',
       url: 'https://drive.google.com/file/d/1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1/view?usp=sharing',
       timestamp: '0:10',
+      thumbnail: 'thumbnail/23_1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -190,6 +213,7 @@
       title: 'Hotel Pumerai Honnavar — Chefs Cooking Edit',
       url: 'https://drive.google.com/file/d/1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj/view?usp=sharing',
       timestamp: '0:20',
+      thumbnail: 'thumbnail/24_1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -197,6 +221,7 @@
       title: 'Hotel Pumerai Honnavar — Breaking Bad Edit (Business & Chemistry)',
       url: 'https://drive.google.com/file/d/1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE/view?usp=sharing',
       timestamp: '0:04',
+      thumbnail: 'thumbnail/25_1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -204,6 +229,7 @@
       title: 'Hotel Pumerai Honnavar — Workers Respect Towards Customers (Premium Edit)',
       url: 'https://drive.google.com/file/d/1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8/view?usp=sharing',
       timestamp: '0:05',
+      thumbnail: 'thumbnail/26_1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -211,6 +237,7 @@
       title: 'Hotel Pumerai Honnavar Chefs — "The Art and the Artist" Edit',
       url: 'https://drive.google.com/file/d/1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX/view?usp=sharing',
       timestamp: '0:02',
+      thumbnail: 'thumbnail/27_1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -218,6 +245,7 @@
       title: 'Hotel Pumerai Honnavar — Happy Independence Day Edit',
       url: 'https://drive.google.com/file/d/1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9/view?usp=sharing',
       timestamp: '0:30',
+      thumbnail: 'thumbnail/28_1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -225,6 +253,7 @@
       title: 'Hotel Pumerai Honnavar — Room Tour (Premium Relaxed Stay)',
       url: 'https://drive.google.com/file/d/1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u/view?usp=sharing',
       timestamp: '0:04',
+      thumbnail: 'thumbnail/29_1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -232,6 +261,7 @@
       title: 'Hotel Pumerai Honnavar — Full Tour',
       url: 'https://drive.google.com/file/d/1gywM4ufM97dQeMJRRSIA1dNChzuONbjL/view?usp=sharing',
       timestamp: '0:09',
+      thumbnail: 'thumbnail/30_1gywM4ufM97dQeMJRRSIA1dNChzuONbjL.jpg',
       category: 'Luxury',
       role: 'Editor'
     },
@@ -241,6 +271,7 @@
       title: 'Seven Hills Architecture — Origin School Built in Just 40 Days',
       url: 'https://drive.google.com/file/d/1omLWdi2fWAczOnN12EmnrDj05UHjhn1s/view?usp=sharing',
       timestamp: '0:59',
+      thumbnail: 'thumbnail/31_1omLWdi2fWAczOnN12EmnrDj05UHjhn1s.jpg',
       category: 'Promotional',
       role: 'Editor'
     },
@@ -248,6 +279,7 @@
       title: 'Classy Cars Davangere — Introduction on 2nd Hand Suzuki Swift',
       url: 'https://drive.google.com/file/d/1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY/view?usp=sharing',
       timestamp: '0:01',
+      thumbnail: 'thumbnail/32_1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY.jpg',
       category: 'Promotional',
       role: 'Editor'
     },
@@ -255,6 +287,7 @@
       title: 'Deepu Car Detailing Studio Davangere — Introduction to Car PPF',
       url: 'https://drive.google.com/file/d/1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1/view?usp=sharing',
       timestamp: '0:06',
+      thumbnail: 'thumbnail/33_1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1.jpg',
       category: 'Promotional',
       role: 'Editor'
     },
@@ -264,6 +297,7 @@
       title: 'GM University Tour Edit',
       url: 'https://drive.google.com/file/d/1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA/view?usp=sharing',
       timestamp: '0:01',
+      thumbnail: 'thumbnail/34_1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA.jpg',
       category: 'University',
       role: 'Editor'
     },
@@ -271,6 +305,7 @@
       title: 'GM University CSE Dept — Admission Open 2026-2027 BTech CSE Promotion',
       url: 'https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=drive_link',
       timestamp: '0:01',
+      thumbnail: 'thumbnail/35_1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF.jpg',
       category: 'University',
       role: 'Editor'
     },
@@ -278,6 +313,7 @@
       title: 'GM University CSE Department Introduction',
       url: 'https://drive.google.com/file/d/1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx/view?usp=sharing',
       timestamp: '0:01',
+      thumbnail: 'thumbnail/36_1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx.jpg',
       category: 'University',
       role: 'Editor'
     },
@@ -287,6 +323,7 @@
       title: 'Client Car Delivery — Tata Mass Edit',
       url: 'https://drive.google.com/file/d/18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY/view?usp=drive_link',
       timestamp: '1:03',
+      thumbnail: 'thumbnail/37_18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY.jpg',
       category: 'Car Delivery',
       role: 'Editor'
     },
@@ -294,6 +331,7 @@
       title: 'Client Car Delivery — Toyota Car Full Mass Edit',
       url: 'https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=drive_link',
       timestamp: '0:51',
+      thumbnail: 'thumbnail/38_1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF.jpg',
       category: 'Car Delivery',
       role: 'Editor'
     }
@@ -334,129 +372,6 @@
 
   function getDirectStreamUrl(fileId) {
     return `https://drive.usercontent.google.com/download?id=${fileId}&export=download`;
-  }
-
-  function parseTimestampSeconds(ts) {
-    if (!ts) return 0;
-    const parts = String(ts).trim().split(':').map(Number);
-    if (parts.some(Number.isNaN)) return 0;
-    if (parts.length === 2) return parts[0] * 60 + parts[1];
-    if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
-    return Number(ts) || 0;
-  }
-
-  // Capture a frame at a requested timestamp from direct Drive MP4 streams
-  // (falls back silently to Drive's default thumbnail for large/non-CORS files).
-  const frameCache = new Map();
-  const captureQueue = [];
-  let activeCaptures = 0;
-  const MAX_CONCURRENT_CAPTURES = 4;
-
-  function runNextCapture() {
-    if (activeCaptures >= MAX_CONCURRENT_CAPTURES || !captureQueue.length) return;
-    const job = captureQueue.shift();
-    activeCaptures++;
-
-    const { img, fileId, seconds } = job;
-    const cacheKey = `${fileId}@${seconds}`;
-
-    if (frameCache.has(cacheKey)) {
-      img.src = frameCache.get(cacheKey);
-      img.style.display = '';
-      activeCaptures--;
-      runNextCapture();
-      return;
-    }
-
-    const tempVideo = document.createElement('video');
-    tempVideo.crossOrigin = 'anonymous';
-    tempVideo.muted = true;
-    tempVideo.playsInline = true;
-    tempVideo.preload = 'auto';
-
-    let settled = false;
-    const cleanup = () => {
-      if (settled) return;
-      settled = true;
-      clearTimeout(timer);
-      tempVideo.onloadedmetadata = null;
-      tempVideo.onseeked = null;
-      tempVideo.onerror = null;
-      tempVideo.removeAttribute('src');
-      tempVideo.load();
-      activeCaptures--;
-      runNextCapture();
-    };
-
-    const timer = setTimeout(cleanup, 15000);
-
-    const captureFrame = () => {
-      try {
-        const vw = tempVideo.videoWidth;
-        const vh = tempVideo.videoHeight;
-        if (vw > 0 && vh > 0) {
-          const maxW = 720;
-          const scale = vw > maxW ? maxW / vw : 1;
-          const canvas = document.createElement('canvas');
-          canvas.width = Math.round(vw * scale);
-          canvas.height = Math.round(vh * scale);
-          const ctx = canvas.getContext('2d');
-          ctx.drawImage(tempVideo, 0, 0, canvas.width, canvas.height);
-          const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
-          frameCache.set(cacheKey, dataUrl);
-          img.src = dataUrl;
-          img.style.display = '';
-        }
-      } catch {
-        // Keep fallback Drive thumbnail if canvas capture fails
-      } finally {
-        cleanup();
-      }
-    };
-
-    tempVideo.onloadedmetadata = () => {
-      const duration = Number.isFinite(tempVideo.duration) ? tempVideo.duration : seconds;
-      const target = seconds <= 0 ? Math.min(0.05, duration) : Math.min(seconds, Math.max(0.05, duration - 0.1));
-      tempVideo.currentTime = target;
-    };
-
-    tempVideo.onseeked = () => {
-      const drawWhenReady = () => {
-        if (settled) return;
-        if (tempVideo.readyState >= 2) {
-          setTimeout(captureFrame, 50);
-        } else {
-          tempVideo.addEventListener('canplay', () => setTimeout(captureFrame, 50), { once: true });
-        }
-      };
-      drawWhenReady();
-    };
-
-    tempVideo.onerror = cleanup;
-    tempVideo.src = getDirectStreamUrl(fileId);
-  }
-
-  function initTimestampThumbnails(grid) {
-    const cards = [...grid.querySelectorAll('.work-card[data-timestamp]')];
-    if (!cards.length || !('IntersectionObserver' in window)) return;
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const card = entry.target;
-        observer.unobserve(card);
-
-        const img = card.querySelector('.work-card__thumb');
-        const fileId = card.dataset.videoId;
-        const seconds = parseTimestampSeconds(card.dataset.timestamp);
-        if (!img || !fileId) return;
-
-        captureQueue.push({ img, fileId, seconds });
-        runNextCapture();
-      });
-    }, { rootMargin: '250px 0px' });
-
-    cards.forEach((card) => observer.observe(card));
   }
 
   /* ─────────────────────────────────────────────────────────────
@@ -521,7 +436,7 @@
     const safeTitle = escapeHtml(video.title);
     const safeCategory = escapeHtml(video.category);
     const safeRole = escapeHtml(video.role || 'Editor');
-    const thumbUrl = getThumbnailUrl(videoId);
+    const thumbUrl = video.thumbnail || getThumbnailUrl(videoId);
 
     article.innerHTML = `
       <span class="edge-light"></span>
@@ -680,7 +595,6 @@
 
     grid.appendChild(fragment);
     initFilters(grid);
-    initTimestampThumbnails(grid);
 
     // Re-init scroll reveal for the newly created cards
     initScrollReveal();
@@ -1018,8 +932,7 @@
     const pad = (n) => String(n).padStart(2, '0');
     return `${pad(Math.floor(f / 86400))}:${pad(Math.floor(f / 1440) % 60)}:${pad(Math.floor(f / 24) % 60)}:${pad(f % 24)}`;
   };
-  const thumbs = () => [...new Set(videos.map((v) => getVideoId(v.url)).filter(Boolean))]
-    .map((id) => getThumbnailUrl(id));
+  const thumbs = () => [...new Set(videos.map((v) => v.thumbnail || getThumbnailUrl(getVideoId(v.url))).filter(Boolean))];
 
   function runPreloader() {
     const el = document.getElementById('preload');
