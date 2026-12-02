@@ -333,7 +333,7 @@
   }
 
   function getDirectStreamUrl(fileId) {
-    return `https://drive.google.com/uc?export=download&id=${fileId}`;
+    return `https://drive.usercontent.google.com/download?id=${fileId}&export=download`;
   }
 
   function parseTimestampSeconds(ts) {
@@ -350,7 +350,7 @@
   const frameCache = new Map();
   const captureQueue = [];
   let activeCaptures = 0;
-  const MAX_CONCURRENT_CAPTURES = 2;
+  const MAX_CONCURRENT_CAPTURES = 4;
 
   function runNextCapture() {
     if (activeCaptures >= MAX_CONCURRENT_CAPTURES || !captureQueue.length) return;
@@ -372,7 +372,7 @@
     tempVideo.crossOrigin = 'anonymous';
     tempVideo.muted = true;
     tempVideo.playsInline = true;
-    tempVideo.preload = 'metadata';
+    tempVideo.preload = 'auto';
 
     let settled = false;
     const cleanup = () => {
@@ -388,15 +388,9 @@
       runNextCapture();
     };
 
-    const timer = setTimeout(cleanup, 12000);
+    const timer = setTimeout(cleanup, 15000);
 
-    tempVideo.onloadedmetadata = () => {
-      const duration = Number.isFinite(tempVideo.duration) ? tempVideo.duration : seconds;
-      const target = seconds <= 0 ? Math.min(0.05, duration) : Math.min(seconds, Math.max(0.05, duration - 0.1));
-      tempVideo.currentTime = target;
-    };
-
-    tempVideo.onseeked = () => {
+    const captureFrame = () => {
       try {
         const vw = tempVideo.videoWidth;
         const vh = tempVideo.videoHeight;
@@ -418,6 +412,24 @@
       } finally {
         cleanup();
       }
+    };
+
+    tempVideo.onloadedmetadata = () => {
+      const duration = Number.isFinite(tempVideo.duration) ? tempVideo.duration : seconds;
+      const target = seconds <= 0 ? Math.min(0.05, duration) : Math.min(seconds, Math.max(0.05, duration - 0.1));
+      tempVideo.currentTime = target;
+    };
+
+    tempVideo.onseeked = () => {
+      const drawWhenReady = () => {
+        if (settled) return;
+        if (tempVideo.readyState >= 2) {
+          setTimeout(captureFrame, 50);
+        } else {
+          tempVideo.addEventListener('canplay', () => setTimeout(captureFrame, 50), { once: true });
+        }
+      };
+      drawWhenReady();
     };
 
     tempVideo.onerror = cleanup;
