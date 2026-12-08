@@ -1038,52 +1038,87 @@
   }
 
 
-  /* ═══ CINEMATIC INTRO (recreated from the reference reel, using this site's own content) ═══ */
+  /* ═══ CINEMATIC INTRO ═══ */
   function playIntro(done) {
     const txt = (s) => (document.querySelector(s)?.textContent || '').replace(/\s+/g, ' ').trim();
     const bio = txt('.hero__description');
     const statement = txt('.hero__title');
     const cta = txt('.contact__sub') || 'Let’s work together';
-    const points = txt('.hero__label').split('·').map((s) => s.trim()).filter(Boolean).slice(0, 4);
+    const points = txt('.hero__label').split('·').map((s) => s.trim()).filter(Boolean).slice(0, 3);
     const counts = {};
     videos.forEach((v) => { counts[v.category] = (counts[v.category] || 0) + 1; });
     const cats = Object.keys(counts).sort((a, b) => counts[b] - counts[a]).slice(0, 3);
     const sets = cats.map((c) => videos.filter((v) => v.category === c).slice(0, 3).map((v) => `https://i.ytimg.com/vi/${getVideoId(v.url)}/hqdefault.jpg`));
     sets.flat().forEach((s) => { const i = new Image(); i.src = s; });
-    const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.9 6.6 5.4 11.1 12 12-6.6.9-11.1 5.4-12 12-.9-6.6-5.4-11.1-12-12C6.6 11.1 11.1 6.6 12 0z"/></svg>';
     const wave = (d, w) => `<path d="${d}" stroke="url(#sg)" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
     const root = document.createElement('div');
-    root.className = 'intro'; root.id = 'intro'; root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', 'Portfolio intro');
+    root.className = 'intro'; root.id = 'intro'; root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', 'ADI.FX intro');
     root.innerHTML = `
-      <div class="in-prog"></div>
+      <div class="in-prog"></div><div class="in-line"></div>
       <div class="in-bg"><svg viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true"><defs>
         <linearGradient id="sg" x1="0" x2="1"><stop offset="0" style="stop-color:var(--c1)" stop-opacity="0"/><stop offset=".5" style="stop-color:var(--c2)" stop-opacity=".85"/><stop offset="1" style="stop-color:var(--c1)" stop-opacity="0"/></linearGradient>
         <filter id="sb" filterUnits="userSpaceOnUse" x="-600" y="-500" width="2800" height="1900"><feGaussianBlur stdDeviation="16"/></filter></defs>
         <g filter="url(#sb)">${wave('M-200 700C200 480 620 860 1000 600S1500 520 1800 640', 90)}${wave('M-200 820C260 640 700 900 1100 720S1500 700 1800 780', 60)}</g>
         <g filter="url(#sb)">${wave('M-200 420C240 260 640 560 1040 380S1500 300 1800 420', 70)}${wave('M-200 240C300 120 700 340 1100 200S1500 160 1800 260', 50)}</g></svg></div>
+      <div class="in-dust" id="in-dust" aria-hidden="true"></div>
       <div class="in-stage" id="in-stage">
-        <div class="in-el in-meta"><span>Video Editor</span><span>&amp;</span><span>Cinematographer</span></div>
-        <h1 class="in-title" aria-hidden="true"><span class="in-fill">PORTFOLIO</span><span class="in-out">PORTFOLIO</span></h1>
-        <img class="in-el in-photo" src="asset/bgremove.png" alt="" onerror="this.remove()">
-        <div class="in-el in-hi"><i>Hi I Am</i><b>Aditya</b></div>
-        <div class="in-el in-box in-bio" id="in-bio"></div>
-        <div class="in-el in-box in-stat"><b id="in-count">0</b><span>Works</span></div>
-        <ul class="in-el in-list" id="in-list">${points.map((p, i) => `<li>${star}<span>${p}</span></li>`).join('')}</ul>
+        <div class="in-glow"></div>
+        <div class="in-head">
+          <p class="in-meta"><span>Video Editor</span><i></i><span>Cinematographer</span></p>
+          <h1 class="in-title" aria-label="ADI.FX"><span class="in-fill" aria-hidden="true">ADI.FX</span><span class="in-out" aria-hidden="true">ADI.FX</span></h1>
+        </div>
+        <img class="in-photo" src="asset/bgremove.png" alt="" onerror="this.remove()">
+        <div class="in-flare"></div>
+        <div class="in-info" id="in-info">
+          <div class="in-col in-left">
+            <p class="in-el in-hi"><em>Hi, I’m</em><b>Aditya</b></p>
+            <p class="in-el in-bio" id="in-bio"></p>
+          </div>
+          <div class="in-col in-right">
+            <div class="in-el in-stat"><b id="in-count">0</b><span>Works</span></div>
+            <ul class="in-list" id="in-list">${points.map((p, i) => `<li><small>0${i + 1}</small><span><b>${p}</b></span></li>`).join('')}</ul>
+          </div>
+        </div>
       </div>
-      <div class="in-frames" id="in-frames"><h2 id="in-cat"></h2><div class="in-f f1"><img alt=""></div><div class="in-f f2"><img alt=""></div><div class="in-f f3"><img alt=""></div></div>
-      <div class="in-end" id="in-end"><p>${statement}</p><a class="in-cta" href="#contact"><img src="asset/aditya.png" alt="" onerror="this.remove()"><span>${cta}</span></a></div>
-      <button class="in-skip" type="button">Skip intro</button>`;
+      <div class="in-frames" id="in-frames"><h2 id="in-cat"></h2>
+        <div class="in-row"><div class="in-f"><img alt=""></div><div class="in-f"><img alt=""></div><div class="in-f"><img alt=""></div></div>
+        <div class="in-dots">${cats.map(() => '<i></i>').join('')}</div></div>
+      <div class="in-end" id="in-end"><p>${statement}</p><a class="in-cta" href="#contact"><img src="asset/bgremove.png" alt="" onerror="this.remove()"><span>${cta}</span></a></div>
+      <div class="in-ctrl">
+        <button class="in-ctl" id="in-pal" type="button" aria-label="Change colour palette"><span class="palette-dot"></span><span class="in-pal-name" id="in-pal-name" aria-live="polite"></span></button>
+        <button class="in-ctl" id="in-th" type="button" aria-label="Switch light or dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="in-skip" type="button">Skip intro</button></div>`;
     document.body.appendChild(root);
     const $ = (s) => root.querySelector(s);
+    const stage = $('#in-stage');
+    // dust
+    const dust = $('#in-dust');
+    if (!reduce) for (let k = 0; k < 22; k++) {
+      const d = document.createElement('i'), s = 1 + Math.random() * 2.5;
+      d.style.cssText = `left:${Math.random() * 100}%;top:${30 + Math.random() * 65}%;width:${s}px;height:${s}px;--dur:${5 + Math.random() * 6}s;--del:${Math.random() * 6}s`;
+      dust.appendChild(d);
+    }
+    // fit title to its zone (never wider than the screen)
     const fitTitle = () => {
       const t = $('.in-title'); t.style.fontSize = '';
-      const w = t.getBoundingClientRect().width, max = innerWidth * 0.92;
+      const max = innerWidth * (innerWidth < 761 ? 0.9 : 0.8);
+      const w = t.getBoundingClientRect().width;
       if (w > max) t.style.fontSize = parseFloat(getComputedStyle(t).fontSize) * (max / w) + 'px';
     };
     fitTitle(); if (document.fonts) document.fonts.ready.then(fitTitle);
+    // pointer parallax
+    if (matchMedia('(pointer: fine)').matches && !reduce) {
+      addEventListener('pointermove', (e) => {
+        root.style.setProperty('--mx', (e.clientX / innerWidth - 0.5).toFixed(3));
+        root.style.setProperty('--my', (e.clientY / innerHeight - 0.5).toFixed(3));
+      });
+    }
     const timers = []; let finished = false;
     const at = (ms, fn) => timers.push(setTimeout(fn, ms));
-    const total = 20500;
+    const total = 20000;
     root.style.setProperty('--total', total + 'ms');
     const finish = () => {
       if (finished) return; finished = true;
@@ -1093,16 +1128,28 @@
       done();
       setTimeout(() => root.remove(), 1300);
     };
+    // colour + theme controls inside the intro reuse the site's own switchers
+    let palTimer;
+    $('#in-pal').addEventListener('click', () => {
+      document.getElementById('palette-toggle')?.click();
+      const lab = $('#in-pal-name');
+      lab.textContent = document.getElementById('palette-name')?.textContent || '';
+      lab.classList.add('show');
+      clearTimeout(palTimer);
+      palTimer = setTimeout(() => lab.classList.remove('show'), 1800);
+    });
+    $('#in-th').addEventListener('click', () => document.getElementById('theme-toggle')?.click());
     $('.in-skip').addEventListener('click', finish);
     $('.in-cta').addEventListener('click', finish);
     addEventListener('keydown', (e) => { if (e.key === 'Escape') finish(); }, { once: true });
     const typeText = (el, s, ms) => {
+      el.classList.add('typing');
       const t0 = performance.now();
       (function step(now) {
         if (finished) return;
         const n = Math.min(s.length, Math.floor(((now - t0) / ms) * s.length));
         el.textContent = s.slice(0, n);
-        if (n < s.length) requestAnimationFrame(step);
+        if (n < s.length) requestAnimationFrame(step); else el.classList.remove('typing');
       })(t0);
     };
     const countTo = (el, n, ms) => {
@@ -1114,33 +1161,34 @@
       })(t0);
     };
     const frames = $('#in-frames');
+    const dots = [...root.querySelectorAll('.in-dots i')];
     const showSet = (i) => {
       frames.classList.remove('on');
       at(520, () => {
         $('#in-cat').textContent = cats[i];
         frames.querySelectorAll('.in-f img').forEach((im, k) => { im.src = sets[i][k % sets[i].length]; });
+        dots.forEach((d, k) => d.classList.toggle('on', k === i));
         frames.classList.add('on');
       });
     };
     requestAnimationFrame(() => root.classList.add('play'));
-    // Scene 1 — outline traces, then metallic fill (0–2.4s)
-    at(1800, () => $('.in-meta').classList.add('on'));
-    at(2300, () => $('.in-photo')?.classList.add('on'));
-    // Scene 2 — introduction (3–9s)
-    at(3200, () => $('.in-hi').classList.add('on'));
-    at(3900, () => { $('#in-bio').classList.add('on'); typeText($('#in-bio'), bio, 3600); });
-    at(5600, () => $('#in-stage').classList.add('push'));
-    at(6200, () => { $('.in-stat').classList.add('on'); countTo($('#in-count'), videos.length, 1200); });
-    at(7200, () => { $('#in-list').classList.add('on'); $('#in-list').querySelectorAll('li').forEach((li, k) => at(k * 500, () => li.classList.add('on'))); });
-    // Scene 3 — silk waves + glass frames (9.6–17s)
-    at(9500, () => $('#in-stage').classList.add('out'));
-    at(9700, () => root.classList.add('waves', 'scene3'));
-    at(10200, () => showSet(0));
-    if (cats[1]) at(12600, () => showSet(1));
-    if (cats[2]) at(15000, () => showSet(2));
-    // Scene 4 — closing line + call to action
-    at(17400, () => { frames.classList.remove('on'); root.classList.remove('scene3'); });
-    at(17800, () => $('#in-end').classList.add('on'));
+    // 1 — title + portrait
+    at(1500, () => stage.classList.add('photo'));
+    at(2300, () => stage.classList.add('meta'));
+    // 2 — introduction (columns beside the portrait; stacked on mobile)
+    at(4200, () => { stage.classList.add('info'); $('.in-hi').classList.add('on'); });
+    at(4900, () => { $('#in-bio').classList.add('on'); typeText($('#in-bio'), bio, 3400); });
+    at(6000, () => { $('.in-stat').classList.add('on'); countTo($('#in-count'), videos.length, 1200); });
+    at(6900, () => $('#in-list').querySelectorAll('li').forEach((li, k) => at(k * 450, () => li.classList.add('on'))));
+    // 3 — showcase
+    at(10200, () => stage.classList.add('out'));
+    at(10400, () => root.classList.add('waves', 'scene3'));
+    at(10900, () => showSet(0));
+    if (cats[1]) at(13300, () => showSet(1));
+    if (cats[2]) at(15700, () => showSet(2));
+    // 4 — close
+    at(18000, () => { frames.classList.remove('on'); root.classList.remove('scene3'); });
+    at(18400, () => $('#in-end').classList.add('on'));
     at(total, finish);
   }
 
