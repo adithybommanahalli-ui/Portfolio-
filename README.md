@@ -238,7 +238,7 @@ Edit the `videos` array in:
 js/main.js
 ```
 
-Add or remove project objects and update the category and role fields.
+Add a project to the `videos` array in [main.js](js/main.js) with its URL, category and your role. Keep the `/shorts/` form of a YouTube Shorts link. The player uses that part of the URL to select the vertical layout. After reloading, check the card title, category and playback on a narrow screen.
 
 ### Change visual styling
 
@@ -340,13 +340,9 @@ Fonts are loaded through Google Fonts in `index.html`.
 
 Portfolio videos are hosted on YouTube and embedded dynamically.
 
-## Author
+### Portfolio creator
 
-**Aditya Basavaraj Bommanahalli**
-
-Video Editor · Cinematographer · Visual Storyteller · Engineering Student
-
-GitHub: [@adithybommanahalli-ui](https://github.com/adithybommanahalli-ui)
+[Aditya Basavaraj](https://github.com/adithybommanahalli-ui) · Video Editor · Cinematographer · Visual Storyteller · Engineering Student
 
 ## License
 
@@ -357,3 +353,7 @@ This repository is primarily a personal portfolio project. Unless otherwise stat
 <p align="center">
   Designed and built to showcase visual storytelling through code and editing.
 </p>
+
+## Author
+
+Aditya Basavaraj
