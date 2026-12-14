@@ -12,7 +12,7 @@
 
   const videos = [
     /* ── Documentry ── */
-    { title: "Documentry Edit on G mallikarjunappa about his life", url: "https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing", category: "Documentry", role: 'Editor' },
+    { title: "Documentry Edit on G mallikarjunappa about his life", url: "https://drive.google.com/file/d/1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ/view?usp=sharing", category: "Documentry", role: 'Editor' },
 
     /* ── Motion Posters/Motion Graphics ── */
     { title: "nkpc electronics Harihara, davangere,motion poster", url: "https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
