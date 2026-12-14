@@ -174,6 +174,7 @@ section{position:relative}
 .work-card:hover .work-card__cta{transform:none;opacity:1}
 .work-card__play{position:absolute;right:.9rem;top:.9rem;width:38px;height:38px;border-radius:50%;background:rgba(8,10,18,.6);backdrop-filter:blur(6px);display:grid;place-items:center;border:1px solid rgba(255,255,255,.15)}
 .work-card__play svg{width:16px;fill:#fff}
+.work-card__duration{position:absolute;right:.7rem;bottom:.7rem;z-index:2;padding:.2rem .4rem;border-radius:4px;background:rgba(0,0,0,.78);color:#fff;font:400 .72rem/1.2 var(--mono);letter-spacing:.02em}
 .work-card__content{padding:1rem 1.1rem 1.15rem}
 .work-card__category{font:400 .72rem/1 var(--mono);color:var(--teal)}
 .work-card__title{font:700 1.3rem/1.1 var(--display);letter-spacing:.01em;margin:.55rem 0 .7rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -187,9 +188,13 @@ section{position:relative}
 .video-modal__container{position:relative;width:min(1100px,92vw);transform:scale(.94);transition:transform .45s var(--ease)}
 .video-modal.open .video-modal__container{transform:none}
 .video-modal.is-short .video-modal__container{width:min(420px,92vw)}
-.video-modal__player{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.video-modal__player{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
 .video-modal.is-short .video-modal__player{aspect-ratio:9/16;max-height:82vh;margin-inline:auto}
 .video-modal__player iframe{width:100%;height:100%;border:0}
+.video-modal__loading{display:none;position:absolute;inset:0;z-index:1;place-content:center;justify-items:center;gap:.8rem;background:rgba(0,0,0,.72);color:#fff}
+.video-modal__player.is-loading .video-modal__loading{display:grid}
+.video-modal__spinner{width:42px;height:42px;border:3px solid rgba(255,255,255,.28);border-top-color:var(--violet-hi);border-radius:50%;animation:video-spin .8s linear infinite}
+@keyframes video-spin{to{transform:rotate(360deg)}}
 .video-modal__close{position:absolute;right:0;top:-3rem;font-size:2rem;line-height:1;width:44px;height:44px}
 
 /* Process: pinned, scroll drives the track */

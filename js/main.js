@@ -12,62 +12,62 @@
 
   const videos = [
     /* ── Documentry ── */
-    { title: "Documentry Edit on G mallikarjunappa about his life", url: "https://drive.google.com/file/d/1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ/view?usp=sharing", category: "Documentry", role: 'Editor' },
+    { title: "Documentry Edit on G mallikarjunappa about his life", url: "https://drive.google.com/file/d/1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ/view?usp=sharing", category: "Documentry", role: 'Editor', duration: '4:31' },
 
     /* ── Motion Posters/Motion Graphics ── */
-    { title: "nkpc electronics Harihara, davangere,motion poster", url: "https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
-    { title: "Orange motors Davangere, Edit on tips for car to last longer", url: "https://drive.google.com/file/d/1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
-    { title: "Pointers Motion graphics edit, On your smsf details", url: "https://drive.google.com/file/d/1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
-    { title: "Pointers Motion Graphics edit on super is frozen in smsf", url: "https://drive.google.com/file/d/1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
-    { title: "Shri Sharada healthcare Motion Graphics Video On Healthcare of pregnant women during pregnancy", url: "https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
+    { title: "nkpc electronics Harihara, davangere,motion poster", url: "https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:12' },
+    { title: "Orange motors Davangere, Edit on tips for car to last longer", url: "https://drive.google.com/file/d/1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:04' },
+    { title: "Pointers Motion graphics edit, On your smsf details", url: "https://drive.google.com/file/d/1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:01' },
+    { title: "Pointers Motion Graphics edit on super is frozen in smsf", url: "https://drive.google.com/file/d/1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:02' },
+    { title: "Shri Sharada healthcare Motion Graphics Video On Healthcare of pregnant women during pregnancy", url: "https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:02' },
 
     /* ── Events/Functions ── */
-    { title: "Anand Pu College Davangere, Anandothsava 2026, Delight event management Davangere", url: "https://drive.google.com/file/d/1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH/view?usp=sharing", category: "Events/Functions", role: 'Editor' },
-    { title: "Clients Satyanarayan pooje function edit", url: "https://drive.google.com/file/d/1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz/view?usp=sharing", category: "Events/Functions", role: 'Editor' },
+    { title: "Anand Pu College Davangere, Anandothsava 2026, Delight event management Davangere", url: "https://drive.google.com/file/d/1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH/view?usp=sharing", category: "Events/Functions", role: 'Editor', duration: '0:07' },
+    { title: "Clients Satyanarayan pooje function edit", url: "https://drive.google.com/file/d/1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz/view?usp=sharing", category: "Events/Functions", role: 'Editor', duration: '0:03' },
 
     /* ── Reels ── */
-    { title: "Lord Jagannath Rath Yatra Edit", url: "https://drive.google.com/file/d/1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL/view?usp=sharing", category: "Reels", role: 'Editor' },
-    { title: "Neymar jr Edit for with great transistions and effects", url: "https://drive.google.com/file/d/10i6hzmrNncV70ltz33692yCkB-tZPxoZ/view?usp=sharing", category: "Reels", role: 'Editor' },
-    { title: "Rcb 2026 Squad money heist inspired edit", url: "https://drive.google.com/file/d/1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5/view?usp=sharing", category: "Reels", role: 'Editor' },
-    { title: "Best team in ipl edit,Rcb Edit", url: "https://drive.google.com/file/d/1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH/view?usp=sharing", category: "Reels", role: 'Editor' },
-    { title: "Chatrapathi Shivaji Edit", url: "https://drive.google.com/file/d/1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB/view?usp=sharing", category: "Reels", role: 'Editor' },
-    { title: "Chatrapathi Shivaji maharaj edit", url: "https://drive.google.com/file/d/1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa/view?usp=sharing", category: "Reels", role: 'Editor' },
-    { title: "Tarakeshewara temple Hangal Edit", url: "https://drive.google.com/file/d/16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-/view?usp=sharing", category: "Reels", role: 'Editor' },
+    { title: "Lord Jagannath Rath Yatra Edit", url: "https://drive.google.com/file/d/1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL/view?usp=sharing", category: "Reels", role: 'Editor', duration: '0:16' },
+    { title: "Neymar jr Edit for with great transistions and effects", url: "https://drive.google.com/file/d/10i6hzmrNncV70ltz33692yCkB-tZPxoZ/view?usp=sharing", category: "Reels", role: 'Editor', duration: '0:02' },
+    { title: "Rcb 2026 Squad money heist inspired edit", url: "https://drive.google.com/file/d/1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5/view?usp=sharing", category: "Reels", role: 'Editor', duration: '0:01' },
+    { title: "Best team in ipl edit,Rcb Edit", url: "https://drive.google.com/file/d/1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH/view?usp=sharing", category: "Reels", role: 'Editor', duration: '0:06' },
+    { title: "Chatrapathi Shivaji Edit", url: "https://drive.google.com/file/d/1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB/view?usp=sharing", category: "Reels", role: 'Editor', duration: '0:10' },
+    { title: "Chatrapathi Shivaji maharaj edit", url: "https://drive.google.com/file/d/1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa/view?usp=sharing", category: "Reels", role: 'Editor', duration: '0:10' },
+    { title: "Tarakeshewara temple Hangal Edit", url: "https://drive.google.com/file/d/16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-/view?usp=sharing", category: "Reels", role: 'Editor', duration: '0:07' },
 
     /* ── Educational ── */
-    { title: "Winners Carrer Academy on govt exams 2026", url: "https://drive.google.com/file/d/19gHz5Q7_pgYW-DLmua0kVv3ron629gcj/view?usp=sharing", category: "Educational", role: 'Editor' },
-    { title: "INSD DAVANGERE, Fashion designing Faculty Exxplaining about the INSD System", url: "https://drive.google.com/file/d/1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_/view?usp=sharing", category: "Educational", role: 'Editor' },
+    { title: "Winners Carrer Academy on govt exams 2026", url: "https://drive.google.com/file/d/19gHz5Q7_pgYW-DLmua0kVv3ron629gcj/view?usp=sharing", category: "Educational", role: 'Editor', duration: '0:01' },
+    { title: "INSD DAVANGERE, Fashion designing Faculty Exxplaining about the INSD System", url: "https://drive.google.com/file/d/1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_/view?usp=sharing", category: "Educational", role: 'Editor', duration: '0:09' },
 
     /* ── Commercial ── */
-    { title: "Superme Computers Davangere, CCTV Camera Promotion", url: "https://drive.google.com/file/d/1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx/view?usp=sharing", category: "Commercial", role: 'Editor' },
-    { title: "NEW Shop Owner Feedback on Ambika Furnitures, RAtnakala Interiors", url: "https://drive.google.com/file/d/1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx/view?usp=sharing", category: "Commercial", role: 'Editor' },
-    { title: "CLIENT Feedback on Ambika Furnitures, Ratnakala interiors, on his HOuse", url: "https://drive.google.com/file/d/1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH/view?usp=sharing", category: "Commercial", role: 'Editor' },
+    { title: "Superme Computers Davangere, CCTV Camera Promotion", url: "https://drive.google.com/file/d/1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx/view?usp=sharing", category: "Commercial", role: 'Editor', duration: '0:02' },
+    { title: "NEW Shop Owner Feedback on Ambika Furnitures, RAtnakala Interiors", url: "https://drive.google.com/file/d/1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx/view?usp=sharing", category: "Commercial", role: 'Editor', duration: '0:09' },
+    { title: "CLIENT Feedback on Ambika Furnitures, Ratnakala interiors, on his HOuse", url: "https://drive.google.com/file/d/1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH/view?usp=sharing", category: "Commercial", role: 'Editor', duration: '0:07' },
 
     /* ── Luxury ── */
-    { title: "Hotel Pumerai Honnavar Workers Intro", url: "https://drive.google.com/file/d/1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar, Edit on delicious rashmalai edit, song Eno Eno Aagide", url: "https://drive.google.com/file/d/1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar, Edit on delicious Rashmalai edit, song hum tere pyar mein sara aalam", url: "https://drive.google.com/file/d/1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar, Chiefs Cooking edit", url: "https://drive.google.com/file/d/1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar, breaking Bad edit, you know the business and i know the chemistry", url: "https://drive.google.com/file/d/1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "HOTEL Pumerai Honnavar, Workers Respect towards there Customers.,Premium edit", url: "https://drive.google.com/file/d/1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar Chefs \"The Art and the artist\" Edit", url: "https://drive.google.com/file/d/1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar Happy Independence Day Edit", url: "https://drive.google.com/file/d/1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar Room Tour, premiuim relaxed stay", url: "https://drive.google.com/file/d/1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u/view?usp=sharing", category: "Luxury", role: 'Editor' },
-    { title: "Hotel Pumerai Honnavar, Full tour", url: "https://drive.google.com/file/d/1gywM4ufM97dQeMJRRSIA1dNChzuONbjL/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar Workers Intro", url: "https://drive.google.com/file/d/1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:00' },
+    { title: "Hotel Pumerai Honnavar, Edit on delicious rashmalai edit, song Eno Eno Aagide", url: "https://drive.google.com/file/d/1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:02' },
+    { title: "Hotel Pumerai Honnavar, Edit on delicious Rashmalai edit, song hum tere pyar mein sara aalam", url: "https://drive.google.com/file/d/1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:10' },
+    { title: "Hotel Pumerai Honnavar, Chiefs Cooking edit", url: "https://drive.google.com/file/d/1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:20' },
+    { title: "Hotel Pumerai Honnavar, breaking Bad edit, you know the business and i know the chemistry", url: "https://drive.google.com/file/d/1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:04' },
+    { title: "HOTEL Pumerai Honnavar, Workers Respect towards there Customers.,Premium edit", url: "https://drive.google.com/file/d/1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:05' },
+    { title: "Hotel Pumerai Honnavar Chefs \"The Art and the artist\" Edit", url: "https://drive.google.com/file/d/1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:02' },
+    { title: "Hotel Pumerai Honnavar Happy Independence Day Edit", url: "https://drive.google.com/file/d/1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:30' },
+    { title: "Hotel Pumerai Honnavar Room Tour, premiuim relaxed stay", url: "https://drive.google.com/file/d/1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:04' },
+    { title: "Hotel Pumerai Honnavar, Full tour", url: "https://drive.google.com/file/d/1gywM4ufM97dQeMJRRSIA1dNChzuONbjL/view?usp=sharing", category: "Luxury", role: 'Editor', duration: '0:09' },
 
     /* ── Promotional ── */
-    { title: "Seven hIlls Archtecture, Origin School Built in just 40 days", url: "https://drive.google.com/file/d/1omLWdi2fWAczOnN12EmnrDj05UHjhn1s/view?usp=sharing", category: "Promotional", role: 'Editor' },
-    { title: "Classy Cars Davangere, Iintroduction on 2nd Hand Suzuki Awift", url: "https://drive.google.com/file/d/1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY/view?usp=sharing", category: "Promotional", role: 'Editor' },
-    { title: "Deepu Car Detailing Studio davangNtroduction to there car ppf", url: "https://drive.google.com/file/d/1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1/view?usp=sharing", category: "Promotional", role: 'Editor' },
+    { title: "Seven hIlls Archtecture, Origin School Built in just 40 days", url: "https://drive.google.com/file/d/1omLWdi2fWAczOnN12EmnrDj05UHjhn1s/view?usp=sharing", category: "Promotional", role: 'Editor', duration: '0:59' },
+    { title: "Classy Cars Davangere, Iintroduction on 2nd Hand Suzuki Awift", url: "https://drive.google.com/file/d/1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY/view?usp=sharing", category: "Promotional", role: 'Editor', duration: '0:01' },
+    { title: "Deepu Car Detailing Studio davangNtroduction to there car ppf", url: "https://drive.google.com/file/d/1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1/view?usp=sharing", category: "Promotional", role: 'Editor', duration: '0:06' },
 
     /* ── University ── */
-    { title: "GM University Tour Edit", url: "https://drive.google.com/file/d/1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA/view?usp=sharing", category: "University", role: 'Editor' },
-    { title: "GM University CSE Dept Admission open for 2026-2027 Btech Cse PROMOTION", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", category: "University", role: 'Editor' },
-    { title: "GM University CSE Deptarment Introduction", url: "https://drive.google.com/file/d/1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx/view?usp=sharing", category: "University", role: 'Editor' },
+    { title: "GM University Tour Edit", url: "https://drive.google.com/file/d/1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA/view?usp=sharing", category: "University", role: 'Editor', duration: '0:01' },
+    { title: "GM University CSE Dept Admission open for 2026-2027 Btech Cse PROMOTION", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", category: "University", role: 'Editor', duration: '0:01' },
+    { title: "GM University CSE Deptarment Introduction", url: "https://drive.google.com/file/d/1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx/view?usp=sharing", category: "University", role: 'Editor', duration: '0:01' },
 
     /* ── Car Delivery ── */
-    { title: "client car delivery TATA, mass edit", url: "https://drive.google.com/file/d/18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY/view?usp=sharing", category: "Car Delivery", role: 'Editor' },
-    { title: "Client car delivery, fully mass edit, Toyota car", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", category: "Car Delivery", role: 'Editor' },
+    { title: "client car delivery TATA, mass edit", url: "https://drive.google.com/file/d/18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY/view?usp=sharing", category: "Car Delivery", role: 'Editor', duration: '1:03' },
+    { title: "Client car delivery, fully mass edit, Toyota car", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", category: "Car Delivery", role: 'Editor', duration: '0:51' },
   ];
 
 
@@ -82,7 +82,7 @@
     return m ? m[1] : null;
   }
   const driveThumb = (id, w = 640) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;
-  const drivePreview = (id) => `https://drive.google.com/file/d/${id}/preview`;
+  const drivePreview = (id) => `https://drive.google.com/file/d/${id}/preview?autoplay=1`;
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
   /* ─────────────────────────────────────────────────────────────
@@ -165,6 +165,7 @@
               <path d="M8 5v14l11-7z"/>
             </svg>
           </div>
+          <span class="work-card__duration">${esc(video.duration)}</span>
           <div class="work-card__overlay">
             <span class="work-card__cta">Watch Video</span>
           </div>
@@ -209,12 +210,20 @@
 
     function openModal(videoId, isShort) {
       modal.classList.toggle('is-short', !!isShort);
-      player.innerHTML = `<iframe
+      player.setAttribute('aria-busy', 'true');
+      player.innerHTML = `<div class="video-modal__loading" role="status" aria-live="polite">
+        <span class="video-modal__spinner" aria-hidden="true"></span>
+        <span class="sr-only">Loading video…</span>
+      </div><iframe
         src="${drivePreview(videoId)}"
         allow="autoplay; fullscreen"
-        allowfullscreen
         title="Video player"
       ></iframe>`;
+      player.classList.add('is-loading');
+      player.querySelector('iframe').addEventListener('load', () => {
+        player.classList.remove('is-loading');
+        player.setAttribute('aria-busy', 'false');
+      }, { once: true });
 
       modal.classList.add('open');
       modal.setAttribute('aria-hidden', 'false');
@@ -228,7 +237,11 @@
 
       // Remove iframe after transition to stop playback
       setTimeout(() => {
-        player.innerHTML = '';
+        if (!modal.classList.contains('open')) {
+          player.innerHTML = '';
+          player.classList.remove('is-loading');
+          player.setAttribute('aria-busy', 'false');
+        }
       }, 350);
     }
 
