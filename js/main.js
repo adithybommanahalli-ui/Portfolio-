@@ -7,274 +7,83 @@
   'use strict';
 
   /* ─────────────────────────────────────────────────────────────
-     YOUTUBE PORTFOLIO — VIDEO DATA
+     PORTFOLIO — VIDEO DATA (Google Drive)
      ───────────────────────────────────────────────────────────── */
 
   const videos = [
+    /* ── Documentry ── */
+    { title: "Documentry Edit on G mallikarjunappa about his life", url: "https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing", category: "Documentry", role: 'Editor' },
 
-    /* ═══════════════════════════════════════════════════════════════
-       FEATURED / PRIORITY WORK
-       These videos appear FIRST on the portfolio.
-       ═══════════════════════════════════════════════════════════════ */
+    /* ── Motion Posters/Motion Graphics ── */
+    { title: "nkpc electronics Harihara, davangere,motion poster", url: "https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
+    { title: "Orange motors Davangere, Edit on tips for car to last longer", url: "https://drive.google.com/file/d/1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
+    { title: "Pointers Motion graphics edit, On your smsf details", url: "https://drive.google.com/file/d/1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
+    { title: "Pointers Motion Graphics edit on super is frozen in smsf", url: "https://drive.google.com/file/d/1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
+    { title: "Shri Sharada healthcare Motion Graphics Video On Healthcare of pregnant women during pregnancy", url: "https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing", category: "Motion Posters/Motion Graphics", role: 'Editor' },
 
-    {
-      title: 'Hotel Pumerai — Promotional Reel',
-      url: 'https://youtube.com/shorts/m5PcQgyvdt4',
-      category: 'Hospitality',
-      role: 'Editor'
-    },
+    /* ── Events/Functions ── */
+    { title: "Anand Pu College Davangere, Anandothsava 2026, Delight event management Davangere", url: "https://drive.google.com/file/d/1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH/view?usp=sharing", category: "Events/Functions", role: 'Editor' },
+    { title: "Clients Satyanarayan pooje function edit", url: "https://drive.google.com/file/d/1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz/view?usp=sharing", category: "Events/Functions", role: 'Editor' },
 
-    {
-      title: 'Ambika Furniture',
-      url: 'https://youtube.com/shorts/v7oaA7IHgcA',
-      category: 'Commercial',
-      role: 'Editor'
-    },
+    /* ── Reels ── */
+    { title: "Lord Jagannath Rath Yatra Edit", url: "https://drive.google.com/file/d/1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL/view?usp=sharing", category: "Reels", role: 'Editor' },
+    { title: "Neymar jr Edit for with great transistions and effects", url: "https://drive.google.com/file/d/10i6hzmrNncV70ltz33692yCkB-tZPxoZ/view?usp=sharing", category: "Reels", role: 'Editor' },
+    { title: "Rcb 2026 Squad money heist inspired edit", url: "https://drive.google.com/file/d/1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5/view?usp=sharing", category: "Reels", role: 'Editor' },
+    { title: "Best team in ipl edit,Rcb Edit", url: "https://drive.google.com/file/d/1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH/view?usp=sharing", category: "Reels", role: 'Editor' },
+    { title: "Chatrapathi Shivaji Edit", url: "https://drive.google.com/file/d/1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB/view?usp=sharing", category: "Reels", role: 'Editor' },
+    { title: "Chatrapathi Shivaji maharaj edit", url: "https://drive.google.com/file/d/1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa/view?usp=sharing", category: "Reels", role: 'Editor' },
+    { title: "Tarakeshewara temple Hangal Edit", url: "https://drive.google.com/file/d/16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-/view?usp=sharing", category: "Reels", role: 'Editor' },
 
-    {
-      title: 'A.F. — Promotional Edit',
-      url: 'https://youtube.com/shorts/miSVqjb3rps',
-      category: 'Commercial',
-      role: 'Editor'
-    },
+    /* ── Educational ── */
+    { title: "Winners Carrer Academy on govt exams 2026", url: "https://drive.google.com/file/d/19gHz5Q7_pgYW-DLmua0kVv3ron629gcj/view?usp=sharing", category: "Educational", role: 'Editor' },
+    { title: "INSD DAVANGERE, Fashion designing Faculty Exxplaining about the INSD System", url: "https://drive.google.com/file/d/1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_/view?usp=sharing", category: "Educational", role: 'Editor' },
 
-    {
-      title: 'Pointers — Edit 01',
-      url: 'https://youtube.com/shorts/Uva1OL3QkRg',
-      category: 'Promotional',
-      role: 'Editor'
-    },
+    /* ── Commercial ── */
+    { title: "Superme Computers Davangere, CCTV Camera Promotion", url: "https://drive.google.com/file/d/1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx/view?usp=sharing", category: "Commercial", role: 'Editor' },
+    { title: "NEW Shop Owner Feedback on Ambika Furnitures, RAtnakala Interiors", url: "https://drive.google.com/file/d/1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx/view?usp=sharing", category: "Commercial", role: 'Editor' },
+    { title: "CLIENT Feedback on Ambika Furnitures, Ratnakala interiors, on his HOuse", url: "https://drive.google.com/file/d/1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH/view?usp=sharing", category: "Commercial", role: 'Editor' },
 
-    {
-      title: 'Pointers — Edit 02',
-      url: 'https://youtube.com/shorts/Pati-GXzDI0',
-      category: 'Promotional',
-      role: 'Editor'
-    },
+    /* ── Luxury ── */
+    { title: "Hotel Pumerai Honnavar Workers Intro", url: "https://drive.google.com/file/d/1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar, Edit on delicious rashmalai edit, song Eno Eno Aagide", url: "https://drive.google.com/file/d/1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar, Edit on delicious Rashmalai edit, song hum tere pyar mein sara aalam", url: "https://drive.google.com/file/d/1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar, Chiefs Cooking edit", url: "https://drive.google.com/file/d/1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar, breaking Bad edit, you know the business and i know the chemistry", url: "https://drive.google.com/file/d/1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "HOTEL Pumerai Honnavar, Workers Respect towards there Customers.,Premium edit", url: "https://drive.google.com/file/d/1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar Chefs \"The Art and the artist\" Edit", url: "https://drive.google.com/file/d/1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar Happy Independence Day Edit", url: "https://drive.google.com/file/d/1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar Room Tour, premiuim relaxed stay", url: "https://drive.google.com/file/d/1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u/view?usp=sharing", category: "Luxury", role: 'Editor' },
+    { title: "Hotel Pumerai Honnavar, Full tour", url: "https://drive.google.com/file/d/1gywM4ufM97dQeMJRRSIA1dNChzuONbjL/view?usp=sharing", category: "Luxury", role: 'Editor' },
 
-    {
-      title: 'INSD Davangere',
-      url: 'https://youtube.com/shorts/DQ6H2W5xdJk',
-      category: 'Institutional',
-      role: 'Editor'
-    },
+    /* ── Promotional ── */
+    { title: "Seven hIlls Archtecture, Origin School Built in just 40 days", url: "https://drive.google.com/file/d/1omLWdi2fWAczOnN12EmnrDj05UHjhn1s/view?usp=sharing", category: "Promotional", role: 'Editor' },
+    { title: "Classy Cars Davangere, Iintroduction on 2nd Hand Suzuki Awift", url: "https://drive.google.com/file/d/1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY/view?usp=sharing", category: "Promotional", role: 'Editor' },
+    { title: "Deepu Car Detailing Studio davangNtroduction to there car ppf", url: "https://drive.google.com/file/d/1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1/view?usp=sharing", category: "Promotional", role: 'Editor' },
 
-    {
-      title: 'Orange',
-      url: 'https://youtube.com/shorts/ESmUaVUW09Q',
-      category: 'Promotional',
-      role: 'Editor'
-    },
+    /* ── University ── */
+    { title: "GM University Tour Edit", url: "https://drive.google.com/file/d/1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA/view?usp=sharing", category: "University", role: 'Editor' },
+    { title: "GM University CSE Dept Admission open for 2026-2027 Btech Cse PROMOTION", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", category: "University", role: 'Editor' },
+    { title: "GM University CSE Deptarment Introduction", url: "https://drive.google.com/file/d/1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx/view?usp=sharing", category: "University", role: 'Editor' },
 
-    {
-      title: 'Winners',
-      url: 'https://youtube.com/shorts/vf7qO1Jg_uc',
-      category: 'Event',
-      role: 'Editor'
-    },
-
-    {
-      title: 'Supreme Computers',
-      url: 'https://youtube.com/shorts/p8tcx907mMM',
-      category: 'Commercial',
-      role: 'Editor'
-    },
-
-    {
-      title: 'SSH',
-      url: 'https://youtube.com/shorts/SXuAxt8pNxs',
-      category: 'Promotional',
-      role: 'Editor'
-    },
-
-    {
-      title: 'Deepu Car Detailing Studio',
-      url: 'https://youtube.com/shorts/BKux6y2jBVU',
-      category: 'Automotive',
-      role: 'Editor'
-    },
-
-    {
-      title: 'NKPC',
-      url: 'https://youtube.com/shorts/RnJn4QessT0',
-      category: 'Promotional',
-      role: 'Editor'
-    },
-
-    {
-      title: 'Hotel Pumerai — Room Showcase',
-      url: 'https://youtube.com/shorts/whaUO4Dd1Qk',
-      category: 'Hospitality',
-      role: 'Editor'
-    },
-
-    {
-      title: 'WE DO',
-      url: 'https://youtube.com/shorts/yJKRffTWXtA',
-      category: 'Promotional',
-      role: 'Editor'
-    },
-
-    {
-      title: 'Hotel Pumerai — Workers',
-      url: 'https://youtube.com/shorts/Yg5Wh6lyqiU',
-      category: 'Hospitality',
-      role: 'Editor'
-    },
-
-    {
-      title: 'Hotel Pumerai — Independence Day',
-      url: 'https://youtube.com/shorts/dM0cNaccPTo',
-      category: 'Event',
-      role: 'Editor'
-    },
-
-
-    /* ═══════════════════════════════════════════════════════════════
-       EXISTING PORTFOLIO WORK
-       ═══════════════════════════════════════════════════════════════ */
-
-    {
-      url: 'https://youtu.be/MZeGjzZO-CY',
-      category: 'Instagram Reel',
-      role: 'Editor'
-    },
-
-    {
-      url: 'https://youtu.be/3Cz5BoeKXlA',
-      category: 'Documentary',
-      role: 'Script Writer & Editor'
-    },
-
-    {
-      url: 'https://youtu.be/4EuBiALfeHI',
-      category: 'Sports Edit',
-      role: 'Editor'
-    },
-
-    {
-      url: 'https://youtu.be/lLyaOzqZaPY',
-      category: 'Promotional',
-      role: 'Editor'
-    },
-
-    {
-      url: 'https://youtu.be/gFaIWhh5SJA',
-      category: 'Client Work',
-      role: 'Videographer & Editor'
-    },
-
-    {
-      url: 'https://youtu.be/Fm07EM3hIPw',
-      category: 'Delivery Video',
-      role: 'Videographer & Editor'
-    },
-
-    {
-      url: 'https://youtube.com/shorts/0sa1uQnqi0Y',
-      category: 'Admission Video',
-      role: 'Editor'
-    },
-
-    {
-      url: 'https://youtube.com/shorts/V_rLp_oOnxg',
-      category: 'Expo Coverage',
-      role: 'Videographer & Editor'
-    },
-
-    {
-      url: 'https://youtu.be/akMWKE8Nzlw',
-      category: 'Sports Edit',
-      role: 'Editor'
-    },
-
-    {
-      url: 'https://youtube.com/shorts/5qi8JwAgidM',
-      category: 'Sports Edit',
-      role: 'Editor'
-    },
-
-    {
-      url: 'https://youtube.com/shorts/VPo5byt3Ifo',
-      category: 'Historical Edit',
-      role: 'Editor'
-    }
-
+    /* ── Car Delivery ── */
+    { title: "client car delivery TATA, mass edit", url: "https://drive.google.com/file/d/18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY/view?usp=sharing", category: "Car Delivery", role: 'Editor' },
+    { title: "Client car delivery, fully mass edit, Toyota car", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", category: "Car Delivery", role: 'Editor' },
   ];
 
 
   /* ─────────────────────────────────────────────────────────────
-     YOUTUBE HELPERS
+     GOOGLE DRIVE HELPERS
+     Files must be shared as "Anyone with the link → Viewer".
      ───────────────────────────────────────────────────────────── */
 
-  // Metadata cache to prevent duplicate API calls
-  const metadataCache = {};
-
-  /**
-   * Extract the video ID from any YouTube URL format.
-   * Supports: youtu.be/ID, youtube.com/watch?v=ID, youtube.com/shorts/ID
-   */
+  /** Extract the Drive file ID from a /file/d/ID/... or ?id=ID link. */
   function getVideoId(url) {
-    try {
-      const parsed = new URL(url);
-
-      // youtu.be/VIDEO_ID
-      if (parsed.hostname === 'youtu.be') {
-        return parsed.pathname.slice(1);
-      }
-
-      // youtube.com/shorts/VIDEO_ID
-      if (parsed.pathname.startsWith('/shorts/')) {
-        return parsed.pathname.split('/shorts/')[1];
-      }
-
-      // youtube.com/watch?v=VIDEO_ID
-      return parsed.searchParams.get('v');
-    } catch {
-      return null;
-    }
+    const m = String(url).match(/\/d\/([\w-]+)/) || String(url).match(/[?&]id=([\w-]+)/);
+    return m ? m[1] : null;
   }
-
-  /**
-   * Fetch metadata (title, thumbnail, channel) from YouTube oEmbed.
-   * Returns cached data if available.
-   */
-  async function fetchMetadata(videoId) {
-    // Return cached result if available
-    if (metadataCache[videoId]) {
-      return metadataCache[videoId];
-    }
-
-    const oembedUrl = `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${videoId}&format=json`;
-
-    try {
-      const response = await fetch(oembedUrl);
-      if (!response.ok) throw new Error(`oEmbed error: ${response.status}`);
-
-      const data = await response.json();
-      const metadata = {
-        title: data.title || 'Untitled',
-        thumbnail: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
-        channel: data.author_name || ''
-      };
-
-      // Cache the result
-      metadataCache[videoId] = metadata;
-      return metadata;
-    } catch (err) {
-      console.warn(`Failed to fetch metadata for ${videoId}:`, err);
-
-      // Fallback with direct thumbnail URL
-      const fallback = {
-        title: 'Video',
-        thumbnail: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
-        channel: ''
-      };
-
-      metadataCache[videoId] = fallback;
-      return fallback;
-    }
-  }
+  const driveThumb = (id, w = 640) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;
+  const drivePreview = (id) => `https://drive.google.com/file/d/${id}/preview`;
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
   /* ─────────────────────────────────────────────────────────────
      BORDER GLOW HANDLERS
@@ -335,7 +144,6 @@
     article.setAttribute('data-video-url', video.url);
 
     // Determine if this is a Shorts video (vertical)
-    const isShorts = video.url.includes('/shorts/');
 
     article.innerHTML = `
       <span class="edge-light"></span>
@@ -347,7 +155,8 @@
           <img
             class="work-card__thumb"
             src="${metadata.thumbnail}"
-            alt="${metadata.title}"
+            alt="${esc(metadata.title)}"
+            referrerpolicy="no-referrer"
             loading="lazy"
             decoding="async"
           />
@@ -357,14 +166,14 @@
             </svg>
           </div>
           <div class="work-card__overlay">
-            <span class="work-card__cta">Watch ${isShorts ? 'Short' : 'Video'}</span>
+            <span class="work-card__cta">Watch Video</span>
           </div>
         </div>
         <div class="work-card__content">
           <div class="work-card__meta">
             <span class="work-card__category">${video.category}</span>
           </div>
-          <h3 class="work-card__title">${metadata.title}</h3>
+          <h3 class="work-card__title">${esc(metadata.title)}</h3>
           <div class="work-card__footer">
             <span class="work-card__role">${video.role}</span>
             ${metadata.channel ? `<span class="work-card__channel">${metadata.channel}</span>` : ''}
@@ -372,6 +181,13 @@
         </div>
       </div>
     `;
+
+    // Drive thumbnails keep the real aspect ratio: use it to pick portrait/landscape styling and player shape
+    const thumb = article.querySelector('.work-card__thumb');
+    article.querySelector('.work-card__visual').style.setProperty('--thumb', `url("${metadata.thumbnail}")`);
+    const setOrient = () => { article.dataset.orient = thumb.naturalHeight > thumb.naturalWidth ? 'portrait' : 'landscape'; };
+    if (thumb.complete && thumb.naturalWidth) setOrient(); else thumb.addEventListener('load', setOrient);
+    thumb.addEventListener('error', () => { thumb.style.display = 'none'; });
 
     article.addEventListener('pointermove', handlePointerMove);
 
@@ -394,8 +210,8 @@
     function openModal(videoId, isShort) {
       modal.classList.toggle('is-short', !!isShort);
       player.innerHTML = `<iframe
-        src="https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0"
-        allow="autoplay; encrypted-media; fullscreen"
+        src="${drivePreview(videoId)}"
+        allow="autoplay; fullscreen"
         allowfullscreen
         title="Video player"
       ></iframe>`;
@@ -439,13 +255,10 @@
 
     const { openModal } = initVideoModal();
 
-    // Fetch all metadata in parallel
-    const metadataPromises = videos.map((video) => {
+    const results = videos.map((video) => {
       const id = getVideoId(video.url);
-      return fetchMetadata(id).then((meta) => ({ video, meta, id }));
+      return { status: 'fulfilled', value: { video, id, meta: { title: video.title, thumbnail: driveThumb(id), channel: '' } } };
     });
-
-    const results = await Promise.allSettled(metadataPromises);
     const fragment = document.createDocumentFragment();
 
     results.forEach((result, index) => {
@@ -456,7 +269,7 @@
 
       // Click handler — open modal
       card.addEventListener('click', () => {
-        openModal(id, video.url.includes('/shorts/'));
+        openModal(id, card.dataset.orient === 'portrait');
       });
 
       fragment.appendChild(card);
@@ -801,8 +614,7 @@
     const pad = (n) => String(n).padStart(2, '0');
     return `${pad(Math.floor(f / 86400))}:${pad(Math.floor(f / 1440) % 60)}:${pad(Math.floor(f / 24) % 60)}:${pad(f % 24)}`;
   };
-  const thumbs = () => videos.map((v) => getVideoId(v.url)).filter(Boolean)
-    .map((id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`);
+  const thumbs = () => [...new Set(videos.map((v) => getVideoId(v.url)).filter(Boolean))].map((id) => driveThumb(id));
 
   function runPreloader() {
     const el = document.getElementById('preload');
@@ -1048,7 +860,7 @@
     const counts = {};
     videos.forEach((v) => { counts[v.category] = (counts[v.category] || 0) + 1; });
     const cats = Object.keys(counts).sort((a, b) => counts[b] - counts[a]).slice(0, 3);
-    const sets = cats.map((c) => videos.filter((v) => v.category === c).slice(0, 3).map((v) => `https://i.ytimg.com/vi/${getVideoId(v.url)}/hqdefault.jpg`));
+    const sets = cats.map((c) => videos.filter((v) => v.category === c).slice(0, 3).map((v) => driveThumb(getVideoId(v.url))));
     sets.flat().forEach((s) => { const i = new Image(); i.src = s; });
     const wave = (d, w) => `<path d="${d}" stroke="url(#sg)" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
     const root = document.createElement('div');
