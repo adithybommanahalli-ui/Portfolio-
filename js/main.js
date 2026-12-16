@@ -11,63 +11,63 @@
      ───────────────────────────────────────────────────────────── */
 
   const videos = [
-    /* ── Documentry ── */
-    { title: "Documentry Edit on G mallikarjunappa about his life", url: "https://drive.google.com/file/d/1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ/view?usp=sharing", thumbnail: 'thumbnail/01_1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ.jpg', category: "Documentry", role: 'Editor', duration: '4:31' },
+    /* ── Documentary ── */
+    { title: "The Life of G. Mallikarjunappa", url: "https://drive.google.com/file/d/1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ/view?usp=sharing", thumbnail: 'thumbnail/01_1ipPnYVn0LCDySc9lSBg5EWQOz216uMLQ.jpg', category: "Documentary", role: 'Editor', featured: true, preview: 'preview/01.mp4', duration: '11:48' },
 
-    /* ── Motion Posters/Motion Graphics ── */
-    { title: "nkpc electronics Harihara, davangere,motion poster", url: "https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing", thumbnail: 'thumbnail/02_1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9.jpg', category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:12' },
-    { title: "Orange motors Davangere, Edit on tips for car to last longer", url: "https://drive.google.com/file/d/1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl/view?usp=sharing", thumbnail: 'thumbnail/03_1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl.jpg', category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:04' },
-    { title: "Pointers Motion graphics edit, On your smsf details", url: "https://drive.google.com/file/d/1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr/view?usp=sharing", thumbnail: 'thumbnail/04_1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr.jpg', category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:01' },
-    { title: "Pointers Motion Graphics edit on super is frozen in smsf", url: "https://drive.google.com/file/d/1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s/view?usp=sharing", thumbnail: 'thumbnail/05_1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s.jpg', category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:02' },
-    { title: "Shri Sharada healthcare Motion Graphics Video On Healthcare of pregnant women during pregnancy", url: "https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing", thumbnail: 'thumbnail/06_1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl.jpg', category: "Motion Posters/Motion Graphics", role: 'Editor', duration: '0:02' },
+    /* ── Motion Graphics ── */
+    { title: "NKPC Electronics — Smart Living in Harihara", url: "https://drive.google.com/file/d/1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9/view?usp=sharing", thumbnail: 'thumbnail/02_1wTxrQpB1uYncQoLLs56iVc0K-hk4Dp_9.jpg', category: "Motion Graphics", role: 'Editor', preview: 'preview/02.mp4', duration: '0:18' },
+    { title: "Orange Motors — How to Make Your Car Last Longer", url: "https://drive.google.com/file/d/1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl/view?usp=sharing", thumbnail: 'thumbnail/03_1xxo4GmlXNuiUfR1iyp1GlejD32BfqLAl.jpg', category: "Motion Graphics", role: 'Editor', preview: 'preview/03.mp4', duration: '0:33' },
+    { title: "Pointers — Understanding Your SMSF Balance", url: "https://drive.google.com/file/d/1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr/view?usp=sharing", thumbnail: 'thumbnail/04_1aaaVKTTHgzmFJWfYhRMHYa6_3_giFZFr.jpg', category: "Motion Graphics", role: 'Editor', preview: 'preview/04.mp4', duration: '0:35' },
+    { title: "Pointers — Is Your Super Frozen?", url: "https://drive.google.com/file/d/1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s/view?usp=sharing", thumbnail: 'thumbnail/05_1Mhyt2phr6jn7oJ0hf_75uLU87OlE0b5s.jpg', category: "Motion Graphics", role: 'Editor', preview: 'preview/05.mp4', duration: '0:40' },
+    { title: "Shri Sharada Healthcare — Care During Pregnancy", url: "https://drive.google.com/file/d/1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl/view?usp=sharing", thumbnail: 'thumbnail/06_1xI-KB6fzsLFyoknnEaXY3B4HFVBPGpwl.jpg', category: "Motion Graphics", role: 'Editor', preview: 'preview/06.mp4', duration: '0:44' },
 
-    /* ── Events/Functions ── */
-    { title: "Anand Pu College Davangere, Anandothsava 2026, Delight event management Davangere", url: "https://drive.google.com/file/d/1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH/view?usp=sharing", thumbnail: 'thumbnail/07_1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH_upright.jpg', category: "Events/Functions", role: 'Editor', duration: '0:07' },
-    { title: "Clients Satyanarayan pooje function edit", url: "https://drive.google.com/file/d/1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz/view?usp=sharing", thumbnail: 'thumbnail/08_1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz.jpg', category: "Events/Functions", role: 'Editor', duration: '0:03' },
+    /* ── Events ── */
+    { title: "Anandothsava 2026 — Anand PU College, Davangere", url: "https://drive.google.com/file/d/1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH/view?usp=sharing", thumbnail: 'thumbnail/07_1AbbbdrrEjG_T6kXmOaPzeprIPNpgllsH_upright.jpg', category: "Events", role: 'Editor', featured: true, preview: 'preview/07.mp4', duration: '1:01' },
+    { title: "Satyanarayana Pooja — A Family Celebration", url: "https://drive.google.com/file/d/1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz/view?usp=sharing", thumbnail: 'thumbnail/08_1HLIXN7Z7n9DOngIPzcJ9_IAKPF1Qgjvz.jpg', category: "Events", role: 'Editor', featured: true, preview: 'preview/08.mp4', duration: '2:42' },
 
     /* ── Reels ── */
-    { title: "Lord Jagannath Rath Yatra Edit", url: "https://drive.google.com/file/d/1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL/view?usp=sharing", thumbnail: 'thumbnail/09_1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL.jpg', category: "Reels", role: 'Editor', duration: '0:16' },
-    { title: "Neymar jr Edit for with great transistions and effects", url: "https://drive.google.com/file/d/10i6hzmrNncV70ltz33692yCkB-tZPxoZ/view?usp=sharing", thumbnail: 'thumbnail/10_10i6hzmrNncV70ltz33692yCkB-tZPxoZ.jpg', category: "Reels", role: 'Editor', duration: '0:02' },
-    { title: "Rcb 2026 Squad money heist inspired edit", url: "https://drive.google.com/file/d/1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5/view?usp=sharing", thumbnail: 'thumbnail/11_1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5.jpg', category: "Reels", role: 'Editor', duration: '0:01' },
-    { title: "Best team in ipl edit,Rcb Edit", url: "https://drive.google.com/file/d/1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH/view?usp=sharing", thumbnail: 'thumbnail/12_1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH.jpg', category: "Reels", role: 'Editor', duration: '0:06' },
-    { title: "Chatrapathi Shivaji Edit", url: "https://drive.google.com/file/d/1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB/view?usp=sharing", thumbnail: 'thumbnail/13_1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB.jpg', category: "Reels", role: 'Editor', duration: '0:10' },
-    { title: "Chatrapathi Shivaji maharaj edit", url: "https://drive.google.com/file/d/1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa/view?usp=sharing", thumbnail: 'thumbnail/14_1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa.jpg', category: "Reels", role: 'Editor', duration: '0:10' },
-    { title: "Tarakeshewara temple Hangal Edit", url: "https://drive.google.com/file/d/16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-/view?usp=sharing", thumbnail: 'thumbnail/15_16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-.jpg', category: "Reels", role: 'Editor', duration: '0:07' },
+    { title: "Lord Jagannath Rath Yatra", url: "https://drive.google.com/file/d/1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL/view?usp=sharing", thumbnail: 'thumbnail/09_1RUj9s5awCxEj9UpPn04xH5JJTQ3oOYoL.jpg', category: "Reels", role: 'Editor', featured: true, preview: 'preview/09.mp4', duration: '0:24' },
+    { title: "Neymar Jr. — A Study in Transitions", url: "https://drive.google.com/file/d/10i6hzmrNncV70ltz33692yCkB-tZPxoZ/view?usp=sharing", thumbnail: 'thumbnail/10_10i6hzmrNncV70ltz33692yCkB-tZPxoZ.jpg', category: "Reels", role: 'Editor', featured: true, preview: 'preview/10.mp4', duration: '0:24' },
+    { title: "RCB 2026 Squad — A Money Heist Tribute", url: "https://drive.google.com/file/d/1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5/view?usp=sharing", thumbnail: 'thumbnail/11_1-KqtFeNIcfrbvh_R8m5NTkxqpzDx3gB5.jpg', category: "Reels", role: 'Editor', featured: true, preview: 'preview/11.mp4', duration: '0:24' },
+    { title: "RCB — The Best Team in the IPL", url: "https://drive.google.com/file/d/1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH/view?usp=sharing", thumbnail: 'thumbnail/12_1CwDTzAmZZXnPmmVmewPpjqw1mE2wYcWH.jpg', category: "Reels", role: 'Editor', preview: 'preview/12.mp4', duration: '0:18' },
+    { title: "Chhatrapati Shivaji — In Silhouette", url: "https://drive.google.com/file/d/1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB/view?usp=sharing", thumbnail: 'thumbnail/13_1_aXFG8rU9kxTCVLFSF5-P_4YOepP1ptB.jpg', category: "Reels", role: 'Editor', preview: 'preview/13.mp4', duration: '0:15' },
+    { title: "Chhatrapati Shivaji Maharaj — The Saffron Flag", url: "https://drive.google.com/file/d/1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa/view?usp=sharing", thumbnail: 'thumbnail/14_1aSfMRJZ10v-JtoK48Z7y0zkEfOoRzEKa.jpg', category: "Reels", role: 'Editor', preview: 'preview/14.mp4', duration: '0:19' },
+    { title: "Tarakeshwara Temple, Hangal", url: "https://drive.google.com/file/d/16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-/view?usp=sharing", thumbnail: 'thumbnail/15_16ww4WmqvTUZlRveMwJbfEy4tXNOAQot-.jpg', category: "Reels", role: 'Editor', preview: 'preview/15.mp4', duration: '0:15' },
 
     /* ── Educational ── */
-    { title: "Winners Carrer Academy on govt exams 2026", url: "https://drive.google.com/file/d/19gHz5Q7_pgYW-DLmua0kVv3ron629gcj/view?usp=sharing", thumbnail: 'thumbnail/16_19gHz5Q7_pgYW-DLmua0kVv3ron629gcj.jpg', category: "Educational", role: 'Editor', duration: '0:01' },
-    { title: "INSD DAVANGERE, Fashion designing Faculty Exxplaining about the INSD System", url: "https://drive.google.com/file/d/1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_/view?usp=sharing", thumbnail: 'thumbnail/17_1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_.jpg', category: "Educational", role: 'Editor', duration: '0:09' },
+    { title: "Winners Career Academy — Government Exams 2026", url: "https://drive.google.com/file/d/19gHz5Q7_pgYW-DLmua0kVv3ron629gcj/view?usp=sharing", thumbnail: 'thumbnail/16_19gHz5Q7_pgYW-DLmua0kVv3ron629gcj.jpg', category: "Educational", role: 'Editor', preview: 'preview/16.mp4', duration: '0:57' },
+    { title: "INSD Davangere — Inside the Fashion Design Program", url: "https://drive.google.com/file/d/1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_/view?usp=sharing", thumbnail: 'thumbnail/17_1NmpsW2mxDS5GAko9yQzpSuTXqmXAhA8_.jpg', category: "Educational", role: 'Editor', preview: 'preview/17.mp4', duration: '1:21' },
 
     /* ── Commercial ── */
-    { title: "Superme Computers Davangere, CCTV Camera Promotion", url: "https://drive.google.com/file/d/1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx/view?usp=sharing", thumbnail: 'thumbnail/18_1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx.jpg', category: "Commercial", role: 'Editor', duration: '0:02' },
-    { title: "NEW Shop Owner Feedback on Ambika Furnitures, RAtnakala Interiors", url: "https://drive.google.com/file/d/1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx/view?usp=sharing", thumbnail: 'thumbnail/19_1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx.jpg', category: "Commercial", role: 'Editor', duration: '0:09' },
-    { title: "CLIENT Feedback on Ambika Furnitures, Ratnakala interiors, on his HOuse", url: "https://drive.google.com/file/d/1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH/view?usp=sharing", thumbnail: 'thumbnail/20_1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH.jpg', category: "Commercial", role: 'Editor', duration: '0:07' },
+    { title: "Supreme Computers — CCTV Cameras", url: "https://drive.google.com/file/d/1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx/view?usp=sharing", thumbnail: 'thumbnail/18_1rSuk3PxOSnveXrjG0smgPoRXX_avf3Qx.jpg', category: "Commercial", role: 'Editor', preview: 'preview/18.mp4', duration: '0:47' },
+    { title: "Ambika Furniture & Ratnakala Interiors — A Shop Owner’s Story", url: "https://drive.google.com/file/d/1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx/view?usp=sharing", thumbnail: 'thumbnail/19_1MwDsl9a7eeFa62y0JamEXPaUwVhHVXEx.jpg', category: "Commercial", role: 'Editor', preview: 'preview/19.mp4', duration: '1:25' },
+    { title: "Ambika Furniture & Ratnakala Interiors — A Homeowner’s Story", url: "https://drive.google.com/file/d/1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH/view?usp=sharing", thumbnail: 'thumbnail/20_1OFxu5KUPjoLF5NH1Bcv4bvgyw0HTG2vH.jpg', category: "Commercial", role: 'Editor', preview: 'preview/20.mp4', duration: '0:56' },
 
     /* ── Luxury ── */
-    { title: "Hotel Pumerai Honnavar Workers Intro", url: "https://drive.google.com/file/d/1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj/view?usp=sharing", thumbnail: 'thumbnail/21_1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj.jpg', category: "Luxury", role: 'Editor', duration: '0:00' },
-    { title: "Hotel Pumerai Honnavar, Edit on delicious rashmalai edit, song Eno Eno Aagide", url: "https://drive.google.com/file/d/1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK/view?usp=sharing", thumbnail: 'thumbnail/22_1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK.jpg', category: "Luxury", role: 'Editor', duration: '0:02' },
-    { title: "Hotel Pumerai Honnavar, Edit on delicious Rashmalai edit, song hum tere pyar mein sara aalam", url: "https://drive.google.com/file/d/1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1/view?usp=sharing", thumbnail: 'thumbnail/23_1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1.jpg', category: "Luxury", role: 'Editor', duration: '0:10' },
-    { title: "Hotel Pumerai Honnavar, Chiefs Cooking edit", url: "https://drive.google.com/file/d/1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj/view?usp=sharing", thumbnail: 'thumbnail/24_1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj.jpg', category: "Luxury", role: 'Editor', duration: '0:20' },
-    { title: "Hotel Pumerai Honnavar, breaking Bad edit, you know the business and i know the chemistry", url: "https://drive.google.com/file/d/1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE/view?usp=sharing", thumbnail: 'thumbnail/25_1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE.jpg', category: "Luxury", role: 'Editor', duration: '0:04' },
-    { title: "HOTEL Pumerai Honnavar, Workers Respect towards there Customers.,Premium edit", url: "https://drive.google.com/file/d/1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8/view?usp=sharing", thumbnail: 'thumbnail/26_1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8.jpg', category: "Luxury", role: 'Editor', duration: '0:05' },
-    { title: "Hotel Pumerai Honnavar Chefs \"The Art and the artist\" Edit", url: "https://drive.google.com/file/d/1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX/view?usp=sharing", thumbnail: 'thumbnail/27_1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX.jpg', category: "Luxury", role: 'Editor', duration: '0:02' },
-    { title: "Hotel Pumerai Honnavar Happy Independence Day Edit", url: "https://drive.google.com/file/d/1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9/view?usp=sharing", thumbnail: 'thumbnail/28_1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9.jpg', category: "Luxury", role: 'Editor', duration: '0:30' },
-    { title: "Hotel Pumerai Honnavar Room Tour, premiuim relaxed stay", url: "https://drive.google.com/file/d/1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u/view?usp=sharing", thumbnail: 'thumbnail/29_1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u.jpg', category: "Luxury", role: 'Editor', duration: '0:04' },
-    { title: "Hotel Pumerai Honnavar, Full tour", url: "https://drive.google.com/file/d/1gywM4ufM97dQeMJRRSIA1dNChzuONbjL/view?usp=sharing", thumbnail: 'thumbnail/30_1gywM4ufM97dQeMJRRSIA1dNChzuONbjL.jpg', category: "Luxury", role: 'Editor', duration: '0:09' },
+    { title: "Hotel Pumerai — Meet the Team", url: "https://drive.google.com/file/d/1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj/view?usp=sharing", thumbnail: 'thumbnail/21_1iQO8gibToNy7s2BuzxaStSwwrGBqlDZj.jpg', category: "Luxury", role: 'Editor', preview: 'preview/21.mp4', duration: '0:09' },
+    { title: "Hotel Pumerai — Rasmalai to “Eno Eno Aagide”", url: "https://drive.google.com/file/d/1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK/view?usp=sharing", thumbnail: 'thumbnail/22_1gjbDw6MZEam3YDj3f_fjO8fneVtW5IbK.jpg', category: "Luxury", role: 'Editor', preview: 'preview/22.mp4', duration: '0:24' },
+    { title: "Hotel Pumerai — Rasmalai to “Hum Tere Pyar Mein”", url: "https://drive.google.com/file/d/1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1/view?usp=sharing", thumbnail: 'thumbnail/23_1KjuFEXSQE_oJO4dTG1sG1GUBTSBr22T1.jpg', category: "Luxury", role: 'Editor', preview: 'preview/23.mp4', duration: '0:25' },
+    { title: "Hotel Pumerai — Inside the Kitchen", url: "https://drive.google.com/file/d/1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj/view?usp=sharing", thumbnail: 'thumbnail/24_1oZrYgmOyI3JsrEi1JZqUOZrkhqByXnJj.jpg', category: "Luxury", role: 'Editor', preview: 'preview/24.mp4', duration: '1:07' },
+    { title: "Hotel Pumerai — A Breaking Bad Tribute", url: "https://drive.google.com/file/d/1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE/view?usp=sharing", thumbnail: 'thumbnail/25_1vXMt9XCE9v5LIl3Nh-F3NAao0MO9CiwE.jpg', category: "Luxury", role: 'Editor', preview: 'preview/25.mp4', duration: '1:07' },
+    { title: "Hotel Pumerai — Welcoming Guests", url: "https://drive.google.com/file/d/1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8/view?usp=sharing", thumbnail: 'thumbnail/26_1rfaqzDPN8dMgGx3JwM9EvEMtsdhfYEC8.jpg', category: "Luxury", role: 'Editor', preview: 'preview/26.mp4', duration: '0:12' },
+    { title: "Hotel Pumerai — The Art and the Artist", url: "https://drive.google.com/file/d/1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX/view?usp=sharing", thumbnail: 'thumbnail/27_1YQfb1l1Q55uwvi8_OTCOxsxof_PIJXNX.jpg', category: "Luxury", role: 'Editor', preview: 'preview/27.mp4', duration: '0:33' },
+    { title: "Hotel Pumerai — Independence Day", url: "https://drive.google.com/file/d/1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9/view?usp=sharing", thumbnail: 'thumbnail/28_1iU6Cc6rk7P7hgvgXGVT6Wqs8Rk-Tt8a9.jpg', category: "Luxury", role: 'Editor', preview: 'preview/28.mp4', duration: '0:36' },
+    { title: "Hotel Pumerai — A Look Inside the Rooms", url: "https://drive.google.com/file/d/1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u/view?usp=sharing", thumbnail: 'thumbnail/29_1CA2Xa1WSDE1aOmSPCV4gXthjqTW8jZ2u.jpg', category: "Luxury", role: 'Editor', preview: 'preview/29.mp4', duration: '0:38' },
+    { title: "Hotel Pumerai — A Tour of the Honnavar Property", url: "https://drive.google.com/file/d/1gywM4ufM97dQeMJRRSIA1dNChzuONbjL/view?usp=sharing", thumbnail: 'thumbnail/30_1gywM4ufM97dQeMJRRSIA1dNChzuONbjL.jpg', category: "Luxury", role: 'Editor', preview: 'preview/30.mp4', duration: '2:58' },
 
     /* ── Promotional ── */
-    { title: "Seven hIlls Archtecture, Origin School Built in just 40 days", url: "https://drive.google.com/file/d/1omLWdi2fWAczOnN12EmnrDj05UHjhn1s/view?usp=sharing", thumbnail: 'thumbnail/31_1omLWdi2fWAczOnN12EmnrDj05UHjhn1s.jpg', category: "Promotional", role: 'Editor', duration: '0:59' },
-    { title: "Classy Cars Davangere, Iintroduction on 2nd Hand Suzuki Awift", url: "https://drive.google.com/file/d/1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY/view?usp=sharing", thumbnail: 'thumbnail/32_1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY.jpg', category: "Promotional", role: 'Editor', duration: '0:01' },
-    { title: "Deepu Car Detailing Studio davangNtroduction to there car ppf", url: "https://drive.google.com/file/d/1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1/view?usp=sharing", thumbnail: 'thumbnail/33_1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1.jpg', category: "Promotional", role: 'Editor', duration: '0:06' },
+    { title: "Seven Hills Architecture — Building Origin School in 40 Days", url: "https://drive.google.com/file/d/1omLWdi2fWAczOnN12EmnrDj05UHjhn1s/view?usp=sharing", thumbnail: 'thumbnail/31_1omLWdi2fWAczOnN12EmnrDj05UHjhn1s.jpg', category: "Promotional", role: 'Editor', preview: 'preview/31.mp4', duration: '1:58' },
+    { title: "Classy Cars — A Pre-Owned Suzuki Swift", url: "https://drive.google.com/file/d/1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY/view?usp=sharing", thumbnail: 'thumbnail/32_1jNoDpHrzKKFT01Ee_eWv_lJHbaD-ecRY.jpg', category: "Promotional", role: 'Editor', preview: 'preview/32.mp4', duration: '0:45' },
+    { title: "Deepu Car Detailing Studio — Paint Protection Film", url: "https://drive.google.com/file/d/1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1/view?usp=sharing", thumbnail: 'thumbnail/33_1TtZIyKZRWP1R2aSDXdWKK34t89z-T9j1.jpg', category: "Promotional", role: 'Editor', preview: 'preview/33.mp4', duration: '1:18' },
 
     /* ── University ── */
-    { title: "GM University Tour Edit", url: "https://drive.google.com/file/d/1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA/view?usp=sharing", thumbnail: 'thumbnail/34_1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA.jpg', category: "University", role: 'Editor', duration: '0:01' },
-    { title: "GM University CSE Dept Admission open for 2026-2027 Btech Cse PROMOTION", url: "https://drive.google.com/file/d/1h86WCaSfL37Z8GLXDryWRWwygxoeomcs/view?usp=sharing", thumbnail: 'thumbnail/35_1h86WCaSfL37Z8GLXDryWRWwygxoeomcs.jpg', category: "University", role: 'Editor', duration: '0:01' },
-    { title: "GM University CSE Deptarment Introduction", url: "https://drive.google.com/file/d/1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx/view?usp=sharing", thumbnail: 'thumbnail/36_1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx.jpg', category: "University", role: 'Editor', duration: '0:01' },
+    { title: "GM University — Campus Tour", url: "https://drive.google.com/file/d/1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA/view?usp=sharing", thumbnail: 'thumbnail/34_1J8wW9Z1RZSnJrJsKJA8HCjEgz_yEGBoA.jpg', category: "University", role: 'Editor', featured: true, preview: 'preview/34.mp4', duration: '0:35' },
+    { title: "GM University — B.Tech CSE Admissions 2026–27", url: "https://drive.google.com/file/d/1h86WCaSfL37Z8GLXDryWRWwygxoeomcs/view?usp=sharing", thumbnail: 'thumbnail/35_1h86WCaSfL37Z8GLXDryWRWwygxoeomcs.jpg', category: "University", role: 'Editor', preview: 'preview/35.mp4', duration: '0:29' },
+    { title: "GM University — Inside the CSE Department", url: "https://drive.google.com/file/d/1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx/view?usp=sharing", thumbnail: 'thumbnail/36_1W-c9-rZUzcJAaGUt0ndTrmh2ICnk8nbx.jpg', category: "University", role: 'Editor', featured: true, preview: 'preview/36.mp4', duration: '4:44' },
 
     /* ── Car Delivery ── */
-    { title: "client car delivery TATA, mass edit", url: "https://drive.google.com/file/d/18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY/view?usp=sharing", thumbnail: 'thumbnail/37_18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY.jpg', category: "Car Delivery", role: 'Editor', duration: '1:03' },
-    { title: "Client car delivery, fully mass edit, Toyota car", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", thumbnail: 'thumbnail/38_1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF.jpg', category: "Car Delivery", role: 'Editor', duration: '0:51' },
+    { title: "Tata — Delivery Day", url: "https://drive.google.com/file/d/18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY/view?usp=sharing", thumbnail: 'thumbnail/37_18zhrRU2FB4dsWd5tmxPhjXVrnLMDgIDY.jpg', category: "Car Delivery", role: 'Editor', preview: 'preview/37.mp4', duration: '1:51' },
+    { title: "Toyota — Delivery Day", url: "https://drive.google.com/file/d/1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF/view?usp=sharing", thumbnail: 'thumbnail/38_1ZFmsIGMhODu5e4hKVP6lVfQLC-IFIarF.jpg', category: "Car Delivery", role: 'Editor', preview: 'preview/38.mp4', duration: '2:15' },
   ];
 
 
@@ -130,6 +130,41 @@
     card.style.setProperty('--cursor-angle', `${angle.toFixed(3)}deg`);
   };
 
+  // Fetch a silent clip only after a deliberate hover. Keep the still on failure.
+  function attachPreview(card, src) {
+    const thumb = card.querySelector('.work-card__thumb');
+    let timer, clip;
+    function stop() {
+      clearTimeout(timer);
+      if (!clip) return;
+      clip.pause();
+      clip.removeAttribute('src');
+      clip.load();
+      clip.remove();
+      clip = null;
+    }
+    card.addEventListener('pointerenter', (event) => {
+      if (event.pointerType === 'touch' || !matchMedia('(any-hover: hover)').matches ||
+          matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return;
+      stop();
+      timer = setTimeout(() => {
+        const video = document.createElement('video');
+        clip = video;
+        video.className = 'work-card__preview';
+        video.muted = true;
+        video.playsInline = true;
+        video.loop = true;
+        video.setAttribute('aria-hidden', 'true');
+        video.src = src;
+        thumb.after(video);
+        video.play().then(() => video.classList.add('playing')).catch(() => {
+          if (clip === video) stop();
+        });
+      }, 220);
+    });
+    ['pointerleave', 'pointercancel', 'click'].forEach(type => card.addEventListener(type, stop));
+  }
+
   /**
    * Create a single portfolio card DOM element.
    */
@@ -138,11 +173,19 @@
     article.className = 'work-card border-glow-card';
     article.setAttribute('data-reveal', '');
     article.setAttribute('data-reveal-delay', (index % 2) + 1);
+    article.tabIndex = 0;
+    article.setAttribute('role', 'button');
+    article.setAttribute('aria-label', 'Play ' + video.title);
+    article.setAttribute('aria-haspopup', 'dialog');
+    article.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        article.click();
+      }
+    });
     article.setAttribute('data-video-id', videoId);
     article.setAttribute('data-category', video.category);
     article.setAttribute('data-video-url', video.url);
-
-    // Determine if this is a Shorts video (vertical)
 
     article.innerHTML = `
       <span class="edge-light"></span>
@@ -189,6 +232,7 @@
     if (thumb.complete && thumb.naturalWidth) setOrient(); else thumb.addEventListener('load', setOrient);
     thumb.addEventListener('error', () => { thumb.style.display = 'none'; });
 
+    attachPreview(article, video.preview);
     article.addEventListener('pointermove', handlePointerMove);
 
     return article;
@@ -207,41 +251,114 @@
 
     if (!modal) return;
 
-    function openModal(videoId, isShort) {
+    let revealTimer, slowTimer, currentFrame, opener;
+    function clearLoading() {
+      clearTimeout(revealTimer);
+      clearTimeout(slowTimer);
+      player.classList.remove('is-loading');
+      player.setAttribute('aria-busy', 'false');
+    }
+
+    function openModal(videoId, isShort, video, card) {
+      opener = card;
+      clearLoading();
       modal.classList.toggle('is-short', !!isShort);
       player.setAttribute('aria-busy', 'true');
-      player.innerHTML = `<div class="video-modal__loading" role="status" aria-live="polite">
-        <span class="video-modal__spinner" aria-hidden="true"></span>
-        <span class="sr-only">Loading video…</span>
-      </div><iframe
-        src="${drivePreview(videoId)}"
-        allow="autoplay; fullscreen"
-        title="Video player"
-      ></iframe>`;
       player.classList.add('is-loading');
-      player.querySelector('iframe').addEventListener('load', () => {
-        player.classList.remove('is-loading');
-        player.setAttribute('aria-busy', 'false');
-      }, { once: true });
+      player.innerHTML = `<div class="video-modal__loading" role="status">
+        <img src="${esc(video.thumbnail)}" alt="">
+        <div class="video-modal__brand">ADI.FX <span>${esc(video.duration)}</span></div>
+        <div class="video-modal__caption">
+          <div class="video-modal__signal" aria-hidden="true">
+            ${[12,24,38,19,28,44,32,15,26,36,18,10].map((height,i) =>
+              `<i style="height:${height}px;animation-delay:-${i * 137}ms"></i>`).join('')}
+          </div>
+          <strong>${esc(video.title)}</strong>
+          <span class="video-modal__status">Loading video…</span>
+          <button type="button" hidden>Show player</button>
+        </div>
+      </div>`;
+      const show = player.querySelector('button');
+      const reveal = (media) => {
+        if (media !== currentFrame) return;
+        if (document.activeElement === show) closeBtn.focus();
+        media.inert = false;
+        clearLoading();
+      };
+      show.addEventListener('click', () => reveal(currentFrame));
+      function mount(media) {
+        clearTimeout(slowTimer);
+        currentFrame = media;
+        media.title = video.title;
+        media.inert = true;
+        player.appendChild(media);
+        slowTimer = setTimeout(() => {
+          player.querySelector('.video-modal__status').textContent = 'Still loading…';
+          show.hidden = false;
+        }, 8000);
+      }
+      function useDrive() {
+        const frame = document.createElement('iframe');
+        frame.allow = 'autoplay; fullscreen';
+        frame.addEventListener('load', () => {
+          if (frame === currentFrame && frame.inert) {
+            revealTimer = setTimeout(() => reveal(frame), 1400);
+          }
+        }, { once: true });
+        frame.src = drivePreview(videoId);
+        mount(frame);
+      }
 
+      // MP4s are keyed by Drive ID so sorting or filtering cannot change the source.
+      const base = document.querySelector('meta[name="video-base"]')?.content;
+      if (base) {
+        const movie = document.createElement('video');
+        movie.controls = true;
+        movie.playsInline = true;
+        movie.poster = video.thumbnail;
+        movie.addEventListener('canplay', () => reveal(movie), { once: true });
+        const fallback = () => {
+          if (movie !== currentFrame) return;
+          movie.pause();
+          movie.remove();
+          movie.removeAttribute('src');
+          movie.load();
+          player.classList.add('is-loading');
+          player.setAttribute('aria-busy', 'true');
+          player.querySelector('.video-modal__status').textContent = 'Opening backup player…';
+          show.hidden = true;
+          useDrive();
+        };
+        movie.addEventListener('error', fallback, { once: true });
+        movie.src = base + encodeURIComponent(videoId) + '.mp4';
+        mount(movie);
+        movie.play().catch(error => {
+          if (error.name === 'NotAllowedError') reveal(movie);
+          else if (error.name !== 'AbortError') fallback();
+        });
+      } else {
+        useDrive();
+      }
       modal.classList.add('open');
       modal.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
+      closeBtn.focus({ preventScroll: true });
     }
 
     function closeModal() {
+      const media = currentFrame;
+      currentFrame = null;
+      if (media instanceof HTMLVideoElement) {
+        media.pause();
+        media.removeAttribute('src');
+        media.load();
+      }
+      clearLoading();
+      player.replaceChildren();
+      opener?.focus({ preventScroll: true });
       modal.classList.remove('open');
       modal.setAttribute('aria-hidden', 'true');
       document.body.style.overflow = '';
-
-      // Remove iframe after transition to stop playback
-      setTimeout(() => {
-        if (!modal.classList.contains('open')) {
-          player.innerHTML = '';
-          player.classList.remove('is-loading');
-          player.setAttribute('aria-busy', 'false');
-        }
-      }, 350);
     }
 
     // Close handlers
@@ -281,7 +398,7 @@
 
       // Click handler — open modal
       card.addEventListener('click', () => {
-        openModal(id, card.dataset.orient === 'portrait');
+        openModal(id, card.dataset.orient === 'portrait', video, card);
       });
 
       fragment.appendChild(card);
@@ -386,7 +503,7 @@
     const cursorEl = document.getElementById('comp-cursor');
     if (!nameEl) return;
 
-    const text = 'COMP_01 — Portfolio_2025.aep';
+    const text = 'COMP_01 — Portfolio_2026.aep';
     let index = 0;
 
     function type() {
@@ -517,9 +634,9 @@
         const target = document.querySelector(link.getAttribute('href'));
         if (target) {
           e.preventDefault();
-          const offset = 80;
+          const offset = matchMedia('(max-width: 899px)').matches ? document.getElementById('site-header').offsetHeight - 20 : 80;
           const top = target.getBoundingClientRect().top + window.scrollY - offset;
-          window.scrollTo({ top, behavior: 'smooth' });
+          window.scrollTo({ top, behavior: reduce ? 'instant' : 'smooth' });
         }
       });
     });
@@ -592,21 +709,23 @@
 
     // ── Mobile toggle ─────────────────────────────────────────────
     if (toggleBtn && mobileOverlay) {
-      toggleBtn.addEventListener('click', () => {
-        const isOpen = mobileOverlay.classList.toggle('open');
-        toggleBtn.classList.toggle('open', isOpen);
-        toggleBtn.setAttribute('aria-label', isOpen ? 'Close menu' : 'Menu');
-        mobileOverlay.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+      const setMenu = (open) => {
+        mobileOverlay.classList.toggle('open', open);
+        document.body.classList.toggle('menu-open', open);
+        toggleBtn.classList.toggle('open', open);
+        toggleBtn.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+        toggleBtn.setAttribute('aria-expanded', String(open));
+        mobileOverlay.setAttribute('aria-hidden', String(!open));
+      };
+      toggleBtn.addEventListener('click', () => setMenu(!mobileOverlay.classList.contains('open')));
+      mobileOverlay.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && mobileOverlay.classList.contains('open')) {
+          setMenu(false);
+          toggleBtn.focus();
+        }
       });
-
-      mobileOverlay.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileOverlay.classList.remove('open');
-          toggleBtn.classList.remove('open');
-          toggleBtn.setAttribute('aria-label', 'Menu');
-          mobileOverlay.setAttribute('aria-hidden', 'true');
-        });
-      });
+      matchMedia('(min-width: 900px)').addEventListener('change', () => setMenu(false));
     }
   }
 
@@ -674,7 +793,7 @@
   function initHeroReel() {
     const reel = document.getElementById('hero-reel');
     const frame = document.querySelector('.comp-preview__frame');
-    const list = thumbs();
+    const list = innerWidth < 900 ? thumbs().slice(0, 12) : thumbs();
     if (reel) {
       const cols = innerWidth < 900 ? 3 : 7;
       for (let c = 0; c < cols; c++) {
@@ -687,7 +806,7 @@
       }
     }
     if (frame) {
-      const picks = list.slice(0, 8);
+      const picks = videos.filter(video => video.featured).map(video => video.thumbnail);
       const imgs = picks.map((s, i) => {
         const im = document.createElement('img');
         im.src = s; im.alt = ''; im.decoding = 'async';
@@ -734,16 +853,17 @@
     };
     addEventListener('scroll', update, { passive: true });
     addEventListener('resize', () => { build(); update(); });
-    setTimeout(build, 1500); setTimeout(build, 4000); build(); update();
+    new ResizeObserver(() => { build(); update(); }).observe(document.body);
+    build(); update();
     // scrub the page by dragging the bar
     const seek = (e) => {
       const r = track.getBoundingClientRect();
       const p = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1);
-      scrollTo({ top: p * (document.documentElement.scrollHeight - innerHeight), behavior: 'auto' });
+      scrollTo({ top: p * (document.documentElement.scrollHeight - innerHeight), behavior: 'instant' });
     };
     track.parentElement.style.pointerEvents = 'auto';
     track.addEventListener('pointerdown', (e) => { track.setPointerCapture(e.pointerId); seek(e); track.onpointermove = seek; });
-    track.addEventListener('pointerup', () => { track.onpointermove = null; });
+    track.addEventListener('lostpointercapture', () => { track.onpointermove = null; });
   }
 
   function initFilters(grid) {
@@ -755,10 +875,16 @@
       b.className = 'chip'; b.type = 'button'; b.textContent = label;
       b.setAttribute('aria-pressed', cat === 'all');
       b.addEventListener('click', () => {
+        const mobile = matchMedia('(max-width: 899px)').matches;
+        const resetScroll = mobile && grid.getBoundingClientRect().top < box.getBoundingClientRect().bottom;
         box.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', c === b));
         grid.querySelectorAll('.work-card').forEach((card) => {
           card.classList.toggle('is-hidden', cat !== 'all' && card.dataset.category !== cat);
         });
+        if (mobile) {
+          box.scrollTo({ left: b.offsetLeft - (box.clientWidth - b.offsetWidth) / 2, behavior: reduce ? 'instant' : 'smooth' });
+          if (resetScroll) grid.scrollIntoView({ block: 'start', behavior: 'instant' });
+        }
       });
       box.appendChild(b);
     };
@@ -865,7 +991,7 @@
   /* ═══ CINEMATIC INTRO ═══ */
   function playIntro(done) {
     const txt = (s) => (document.querySelector(s)?.textContent || '').replace(/\s+/g, ' ').trim();
-    const bio = txt('.hero__description');
+    const bio = "I'm Aditya, an engineering student, Cinematographer, Video Editor passionate about turning real moments into cinematic stories. From documentaries to promotional films and motion graphics, every project is crafted with purpose, emotion, and attention to detail.";
     const statement = txt('.hero__title');
     const cta = txt('.contact__sub') || 'Let’s work together';
     const points = txt('.hero__label').split('·').map((s) => s.trim()).filter(Boolean).slice(0, 3);
@@ -932,6 +1058,7 @@
       const w = t.getBoundingClientRect().width;
       if (w > max) t.style.fontSize = parseFloat(getComputedStyle(t).fontSize) * (max / w) + 'px';
     };
+    window.addEventListener('resize', fitTitle);
     fitTitle(); if (document.fonts) document.fonts.ready.then(fitTitle);
     // pointer parallax
     if (matchMedia('(pointer: fine)').matches && !reduce) {
@@ -948,6 +1075,7 @@
       if (finished) return; finished = true;
       timers.forEach(clearTimeout);
       try { sessionStorage.setItem('introSeen', '1'); } catch (e) {}
+      window.removeEventListener('resize', fitTitle);
       root.classList.add('exit');
       done();
       setTimeout(() => root.remove(), 1300);
