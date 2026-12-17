@@ -10,6 +10,12 @@
   <a href="https://github.com/adithybommanahalli-ui/Portfolio-">Source Code</a>
 </p>
 
+## Illustrated walkthrough
+
+[![Play a project without leaving the portfolio](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/Portfolio-/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/Portfolio-/main/docs/walkthrough.mp4)
+
 ## Overview
 
 This repository contains my personal creative portfolio website, designed around a **cinematic dark interface** with visual references to professional post-production software.
